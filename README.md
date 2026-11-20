@@ -85,7 +85,7 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
-	<summary> <b>GJBaseGameLayer</b>  (68)</summary>
+	<summary> <b>GJBaseGameLayer</b>  (69)</summary>
 	<ul>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/activateCustomRing.cpp">activateCustomRing</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/activatedAudioTrigger.cpp">activatedAudioTrigger</a></li>
@@ -117,6 +117,7 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2091/GJBaseGameLayer/getTargetGroup.cpp">getTargetGroup</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/getTargetGroupOrigin.cpp">getTargetGroupOrigin</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/gravBumpPlayer.cpp">gravBumpPlayer</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer/isGroupParentOf.cpp">isGroupParentOf</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/isPlayer2Button.cpp">isPlayer2Button</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/manualUpdateObjectColors.cpp">manualUpdateObjectColors</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/objectsCollided.cpp">objectsCollided</a></li>
