@@ -85,7 +85,7 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
-	<summary> <b>GJBaseGameLayer</b>  (69)</summary>
+	<summary> <b>GJBaseGameLayer</b>  (71)</summary>
 	<ul>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/activateCustomRing.cpp">activateCustomRing</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/activatedAudioTrigger.cpp">activatedAudioTrigger</a></li>
@@ -93,6 +93,7 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2091/GJBaseGameLayer/activateObjectControlTrigger.cpp">activateObjectControlTrigger</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/activatePlatformerEndTrigger.cpp">activatePlatformerEndTrigger</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/addPoints.cpp">addPoints</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer/addToObjectsToShow.cpp">addToObjectsToShow</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/addToSpeedObjects.cpp">addToSpeedObjects</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/animateInGroundNew.cpp">animateInGroundNew</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/applyShake.cpp">applyShake</a></li>
@@ -127,6 +128,7 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2091/GJBaseGameLayer/playGravityEffect.cpp">playGravityEffect</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/postUpdate.cpp">postUpdate</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/preResumeGame.cpp">preResumeGame</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer/preUpdateVisibility.cpp">preUpdateVisibility</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/processCheckpoints.cpp">processCheckpoints</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/processReplayCheckpoint.cpp">processReplayCheckpoint</a></li>
 		<li><a href="./versions/2.2091/GJBaseGameLayer/removeAllCheckpoints.cpp">removeAllCheckpoints</a></li>

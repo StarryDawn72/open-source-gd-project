@@ -10,6 +10,10 @@
 #define kGVDisableSongAlert "0083"
 #define kGVShownCoinDisclaimer "0063"
 #define kGVCheckIfServerOnline "0055"
+#define kGVStaticTraceArrows "0181"
+#define kGVHideInvisible "0121"
+
+#define kMaxCameraBounds 10000000.f
 
 #define kMaxBirdFrame 149
 #define kMaxDartFrame 96
