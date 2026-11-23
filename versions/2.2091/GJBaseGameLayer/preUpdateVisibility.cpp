@@ -100,7 +100,7 @@ void GJBaseGameLayer::preUpdateVisibility(float dt)
     float camTop = viewRect.getMaxY();
     float camBottom = viewRect.getMinY();
 
-    // camera bounds cap at 10,000,000
+    // camera bounds cap at 10,000,000 (kMaxCameraBounds)
     int leftSectionIdx = MAX(floorf(MIN(camLeft, kMaxCameraBounds) * m_sectionXFactor) - 1.f, 0);
     int rightSectionIdx = MAX(ceilf(MIN(camRight, kMaxCameraBounds) * m_sectionXFactor) + 1.f, 0);
     int bottomSectionIdx = MAX(floorf(MIN(camBottom, kMaxCameraBounds) * m_sectionYFactor) - 1.f, 0);
@@ -116,8 +116,8 @@ void GJBaseGameLayer::preUpdateVisibility(float dt)
 
     int xSections = m_sections.size();
 
-    // deactivate last frame's visible objects first
-    // (this detaches them from their batch nodes)
+    // go through last frame's sections and
+    // mark their objects as able to be removed
     for (int x = m_leftSectionIndex; x <= m_rightSectionIndex && x < xSections; x++) {
         std::vector<std::vector<GameObject*>*>* xSection = m_sections[x];
 
@@ -340,7 +340,7 @@ void GJBaseGameLayer::preUpdateVisibility(float dt)
         bool offScreen = obj->m_outerSectionIndex < leftSectionIdx
                       || obj->m_outerSectionIndex > rightSectionIdx
                       || obj->m_middleSectionIndex < bottomSectionIdx
-                      || obj->m_middleSectionIndex > topSectionIdx
+                      || obj->m_middleSectionIndex > topSectionIdx;
 
         if (offScreen) obj->deactivateObject(true);
     }
