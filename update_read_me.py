@@ -19,7 +19,7 @@ Complex functions are verified by overriding the original and testing the behavi
 ## Information
 
 - Game versions: 2.2081, 2.2091
-- Software used for reversing: [Hex-Rays IDA Professional 9.3](https://hex-rays.com/ida-pro) with [BromaIDA for symbols](https://github.com/Stazzical/BromaIDA)
+- Software used for reversing: [Hex-Rays IDA Professional 9.5](https://hex-rays.com/ida-pro) with [BromaIDA for symbols](https://github.com/Stazzical/BromaIDA)
 
 ## Contribution (please read)
 

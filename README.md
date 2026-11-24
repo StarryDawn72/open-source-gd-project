@@ -16,7 +16,7 @@ Complex functions are verified by overriding the original and testing the behavi
 ## Information
 
 - Game versions: 2.2081, 2.2091
-- Software used for reversing: [Hex-Rays IDA Professional 9.3](https://hex-rays.com/ida-pro) with [BromaIDA for symbols](https://github.com/Stazzical/BromaIDA)
+- Software used for reversing: [Hex-Rays IDA Professional 9.5](https://hex-rays.com/ida-pro) with [BromaIDA for symbols](https://github.com/Stazzical/BromaIDA)
 
 ## Contribution (please read)
 
@@ -172,6 +172,13 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2091/GravityEffectSprite/draw.cpp">draw</a></li>
 		<li><a href="./versions/2.2091/GravityEffectSprite/init.cpp">init</a></li>
 		<li><a href="./versions/2.2091/GravityEffectSprite/updateSpritesColor.cpp">updateSpritesColor</a></li>
+	</ul>
+</details>
+<details>
+	<summary> <b>LevelEditorLayer</b>  (2)</summary>
+	<ul>
+		<li><a href="./versions/2.2091/LevelEditorLayer/forceShowSelectedObjects.cpp">forceShowSelectedObjects</a></li>
+		<li><a href="./versions/2.2091/LevelEditorLayer/updateVisibility.cpp">updateVisibility</a></li>
 	</ul>
 </details>
 <details>

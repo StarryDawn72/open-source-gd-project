@@ -1,7 +1,5 @@
 /*
-	
 	Per frame object visibility pass exclusive to the editor.
-	
 */
 void LevelEditorLayer::updateVisibility(float dt)
 {
@@ -9,13 +7,12 @@ void LevelEditorLayer::updateVisibility(float dt)
     preUpdateVisibility(dt);
     forceShowSelectedObjects(false);
 
-    bool isPlaytesting = m_playbackMode == PlaybackMode::Playing;
+    bool playtesting = m_playbackMode == PlaybackMode::Playing;
 
     ccColor3B player1ChannelColor = m_effectManager->activeColorForIndex(1005);
     m_effectManager->calculateLightBGColor(player1ChannelColor);
 
-    ccColor3B backgroundColor = m_background->getColor();
-    ccColor3B brightenedBGColor = GameToolbox::transformColor(backgroundColor, ccHSVValue(0.0f, -0.3f, 0.4f, true, true));
+    ccColor3B brightenedBGColor = GameToolbox::transformColor(m_background->getColor(), ccHSVValue(0.0f, -0.3f, 0.4f, true, true));
 
     bool gvHideInvisible = GM->getGameVariable("0121"); // "Hide invisible" editor option
 
@@ -75,13 +72,13 @@ void LevelEditorLayer::updateVisibility(float dt)
 
         if (obj->getType() == GameObjectType::Collectible) {
 
-			float offset = isPlaytesting ? m_hoverNode->getPosition().y : 0.0f;
+			float offset = playtesting ? m_hoverNode->getPosition().y : 0.0f;
             ((EffectGameObject*)obj)->updateInteractiveHover(offset);
         }
 
 		float editorOpacity = 0.0f;
 
-        if (isPlaytesting || validGroup(obj, false))
+        if (playtesting || validGroup(obj, false))
             editorOpacity = 255.0f;
         else
             editorOpacity = 50.0f;
@@ -114,7 +111,7 @@ void LevelEditorLayer::updateVisibility(float dt)
                 objSecondaryColor->m_opacity = m_effectManager->activeOpacityForIndex(objSecondaryColorMode);
             }
 
-			ccColor3B activeMainColor = ccc3(255, 255, 255); // what
+			ccColor3B activeMainColor = ccc3(255, 255, 255);
 
             activeMainColor = m_effectManager->activeColorForIndex(objMainColorMode);
 

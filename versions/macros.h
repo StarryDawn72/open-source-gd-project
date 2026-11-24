@@ -12,6 +12,7 @@
 #define kGVCheckIfServerOnline "0055"
 #define kGVStaticTraceArrows "0181"
 #define kGVHideInvisible "0121"
+#define kGVEditorLDM "0209"
 
 #define kMaxCameraBounds 10000000.f
 

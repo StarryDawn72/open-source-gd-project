@@ -82,3 +82,15 @@ void limitCamera(CCPoint& pos, CCPoint max, CCPoint min)
     pos.x = MAX(pos.x, min.x);
     pos.y = MAX(pos.y, min.y);
 }
+
+/*
+    Used only in LevelEditorLayer. Name is a guess.
+*/
+static bool isDefaultHSV(ccHSVValue& hsv)
+{
+    return hsv.h == 0.f
+        && hsv.s == 1.f
+        && hsv.v == 1.f
+        && !hsv.absoluteSaturation
+        && !hsv.absoluteBrightness;
+}
