@@ -84,7 +84,7 @@ void limitCamera(CCPoint& pos, CCPoint max, CCPoint min)
 }
 
 /*
-    Used only in LevelEditorLayer. Name is a guess.
+    Used only in LevelEditorLayer. Name is a guess, it's static so the symbol didn't survive.
 */
 static bool isDefaultHSV(ccHSVValue& hsv)
 {
@@ -93,4 +93,23 @@ static bool isDefaultHSV(ccHSVValue& hsv)
         && hsv.v == 1.f
         && !hsv.absoluteSaturation
         && !hsv.absoluteBrightness;
+}
+
+/*
+    Only used in LevelEditorLayer::updateGameObjects in a qsort call.
+*/
+int triggerCompEffect(const void* a, const void* b)
+{
+    EffectGameObject* objA = *(EffectGameObject**)a;
+    EffectGameObject* objB = *(EffectGameObject**)b;
+
+    float delayA = objA->m_spawnTriggerDelay;
+    float delayB = objB->m_spawnTriggerDelay;
+
+    if (delayA == delayB) {
+        delayA += objA->getTag();
+        delayB += objB->getTag();
+    }
+
+    return (int)(delayA > delayB) - (int)(delayA < delayB);
 }
