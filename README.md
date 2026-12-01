@@ -84,6 +84,12 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
+	<summary> <b>EndLevelLayer</b>  (1)</summary>
+	<ul>
+		<li><a href="./versions/2.2091/EndLevelLayer.cpp#L7">getEndText</a></li>
+	</ul>
+</details>
+<details>
 	<summary> <b>GameObject</b>  (9)</summary>
 	<ul>
 		<li><a href="./versions/2.2091/GameObject.cpp#L5">getObjectRectDirty</a></li>

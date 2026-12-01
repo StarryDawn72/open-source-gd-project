@@ -12,5 +12,6 @@
 #define kGVStaticTraceArrows "0181"
 #define kGVHideInvisible "0121"
 #define kGVEditorLDM "0209"
+#define kGVRandomOption001 "0095"
 
 // TODO: make class
