@@ -1,12 +1,10 @@
 #include "GravityEffectSprite.h"
 
-USING_NS_CC;
+using namespace cocos2d;
 
 #define kTagGravityEffectBatch 1
 
-void GravityEffectSprite::draw()
-{
-}
+void GravityEffectSprite::draw() {}
 
 void GravityEffectSprite::updateSpritesColor(ccColor3B color)
 {

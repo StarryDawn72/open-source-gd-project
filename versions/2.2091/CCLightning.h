@@ -1,4 +1,5 @@
-#pragma once
+#ifndef __CCLightning__NODE_H__
+#define __CCLightning__NODE_H__
 
 #include "cocos2d.h"
 
@@ -14,7 +15,7 @@ public:
     static CCLightning* lightningWithStrikePoint(CCPoint strikePoint);
 
     void strikeFinished();
-    void draw();
+    virtual void draw();
     void strike();
     bool initWithStrikePoint(CCPoint strikePoint1, CCPoint strikePoint2, float duration);
     bool initWithStrikePoint(CCPoint strikePoint);
@@ -37,7 +38,7 @@ public:
     bool isCascadeColorEnabled();
     void setCascadeColorEnabled(bool cascadeColorEnabled);
 
-private:
+
     CCPoint m_strikePoint = CCPointZero;
     CCPoint m_strikePoint2 = CCPointZero;
     bool m_split = false;
@@ -45,15 +46,15 @@ private:
     int m_displacement = 0;
     int m_minDisplacement = 0;
     unsigned long long m_seed = 0;
-    bool m_removeAfterFinished = false;
-    bool m_unkBool; // unused
 
     float m_lineWidth = 2;
-    CCPoint* m_lightningPoints = NULL;
-    float m_duration = 0.5f;
-    unsigned int m_numPoints = 0;
+    bool m_unkBool; // unused
+    bool m_removeAfterFinished = false;
     
+    float m_duration = 0.5f;
     float m_opacityModify = 1.0f;
+    CCPoint* m_lightningPoints = NULL;
+    unsigned int m_numPoints = 0;
 
     GLubyte m_displayedOpacity = 0;
     GLubyte m_opacity = 0;
@@ -66,3 +67,4 @@ private:
 };
 
 }
+#endif // __CCLightning__NODE_H__

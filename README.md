@@ -32,369 +32,428 @@ If you are in need of a function's code that isn't already on this list, or want
 
 You should view the existing reconstructions on this repo to get an idea of the style before submission.
 
-## Shortcut links to entries per class
+## Functions
 
 ### 2.2091
 
 <details>
 	<summary> <b>CCCircleWave ✔️</b>  (11)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/CCCircleWave/baseSetup.cpp">baseSetup</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/CCCircleWave.cpp">CCCircleWave</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/create.cpp">create</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/draw.cpp">draw</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/followObject.cpp">followObject</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/init.cpp">init</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/removeMeAndCleanup.cpp">removeMeAndCleanup</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/setPosition.cpp">setPosition</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/updatePosition.cpp">updatePosition</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/updateTweenAction.cpp">updateTweenAction</a></li>
-		<li><a href="./versions/2.2091/CCCircleWave/~CCCircleWave.cpp">~CCCircleWave</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L5">updatePosition</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L10">~CCCircleWave</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L15">setPosition</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L26">draw</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L54">removeMeAndCleanup</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L62">baseSetup</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L76">init</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L118">create</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L131">create</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L136">followObject</a></li>
+		<li><a href="./versions/2.2091/CCCircleWave.cpp#L150">updateTweenAction</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>CCCircleWaveDelegate ✔️</b>  (1)</summary>
+	<summary> <b>CCLightning ✔️</b>  (26)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/CCCircleWaveDelegate/circleWaveWillBeRemoved.cpp">circleWaveWillBeRemoved</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L7">~CCLightning</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L12">getOpacity</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L17">getDisplayedOpacity</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L22">setOpacity</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L27">getColor</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L32">setColor</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L37">isOpacityModifyRGB</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L42">setOpacityModifyRGB</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L47">updateDisplayedOpacity</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L52">isCascadeOpacityEnabled</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L57">setCascadeOpacityEnabled</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L62">getDisplayedColor</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L67">updateDisplayedColor</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L72">isCascadeColorEnabled</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L77">setCascadeColorEnabled</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L82">strikeFinished</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L87">getNextRandom</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L93">drawLightning</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L114">draw</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L131">strike</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L141">initWithStrikePoint</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L164">initWithStrikePoint</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L169">lightningWithStrikePoint</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L183">lightningWithStrikePoint</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L197">strikeRandom</a></li>
+		<li><a href="./versions/2.2091/CCLightning.cpp#L203">strikeWithSeed</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>CCLightning ✔️</b>  (21)</summary>
+	<summary> <b>GameObject</b>  (9)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/CCLightning/draw.cpp">draw</a></li>
-		<li><a href="./versions/2.2091/CCLightning/getColor.cpp">getColor</a></li>
-		<li><a href="./versions/2.2091/CCLightning/getDisplayedColor.cpp">getDisplayedColor</a></li>
-		<li><a href="./versions/2.2091/CCLightning/getDisplayedOpacity.cpp">getDisplayedOpacity</a></li>
-		<li><a href="./versions/2.2091/CCLightning/getOpacity.cpp">getOpacity</a></li>
-		<li><a href="./versions/2.2091/CCLightning/initWithStrikePoint.cpp">initWithStrikePoint</a></li>
-		<li><a href="./versions/2.2091/CCLightning/isCascadeColorEnabled.cpp">isCascadeColorEnabled</a></li>
-		<li><a href="./versions/2.2091/CCLightning/isCascadeOpacityEnabled.cpp">isCascadeOpacityEnabled</a></li>
-		<li><a href="./versions/2.2091/CCLightning/isOpacityModifyRGB.cpp">isOpacityModifyRGB</a></li>
-		<li><a href="./versions/2.2091/CCLightning/lightningWithStrikePoint.cpp">lightningWithStrikePoint</a></li>
-		<li><a href="./versions/2.2091/CCLightning/setCascadeColorEnabled.cpp">setCascadeColorEnabled</a></li>
-		<li><a href="./versions/2.2091/CCLightning/setCascadeOpacityEnabled.cpp">setCascadeOpacityEnabled</a></li>
-		<li><a href="./versions/2.2091/CCLightning/setColor.cpp">setColor</a></li>
-		<li><a href="./versions/2.2091/CCLightning/setOpacity.cpp">setOpacity</a></li>
-		<li><a href="./versions/2.2091/CCLightning/setOpacityModifyRGB.cpp">setOpacityModifyRGB</a></li>
-		<li><a href="./versions/2.2091/CCLightning/strike.cpp">strike</a></li>
-		<li><a href="./versions/2.2091/CCLightning/strikeFinished.cpp">strikeFinished</a></li>
-		<li><a href="./versions/2.2091/CCLightning/strikeRandom.cpp">strikeRandom</a></li>
-		<li><a href="./versions/2.2091/CCLightning/strikeWithSeed.cpp">strikeWithSeed</a></li>
-		<li><a href="./versions/2.2091/CCLightning/updateDisplayedColor.cpp">updateDisplayedColor</a></li>
-		<li><a href="./versions/2.2091/CCLightning/updateDisplayedOpacity.cpp">updateDisplayedOpacity</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L5">getObjectRectDirty</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L10">getObjectRect</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L15">getObjectRectPointer</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L27">slopeYPos</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L69">slopeYPos</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L79">slopeYPos</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L84">getObjectRect</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L114">getObjectRect2</a></li>
+		<li><a href="./versions/2.2091/GameObject.cpp#L132">createAndAddParticle</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>GJBaseGameLayer</b>  (71)</summary>
+	<summary> <b>GJBaseGameLayer</b>  (73)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/activateCustomRing.cpp">activateCustomRing</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/activatedAudioTrigger.cpp">activatedAudioTrigger</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/activateEndTrigger.cpp">activateEndTrigger</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/activateObjectControlTrigger.cpp">activateObjectControlTrigger</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/activatePlatformerEndTrigger.cpp">activatePlatformerEndTrigger</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/addPoints.cpp">addPoints</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/addToObjectsToShow.cpp">addToObjectsToShow</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/addToSpeedObjects.cpp">addToSpeedObjects</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/animateInGroundNew.cpp">animateInGroundNew</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/applyShake.cpp">applyShake</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/asyncBGLoaded.cpp">asyncBGLoaded</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/asyncGLoaded.cpp">asyncGLoaded</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/asyncMGLoaded.cpp">asyncMGLoaded</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/canTouchObject.cpp">canTouchObject</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/checkCollision.cpp">checkCollision</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/checkForEnd.cpp">checkForEnd</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/checkSnapshot.cpp">checkSnapshot</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/checkSpawnAbuse.cpp">checkSpawnAbuse</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/controlDynamicMoveCommand.cpp">controlDynamicMoveCommand</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/destroyPlayer.cpp">destroyPlayer</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/didRotateGameplay.cpp">didRotateGameplay</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/flipArt.cpp">flipArt</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getActiveOrderSpawnObjects.cpp">getActiveOrderSpawnObjects</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getBumpMod.cpp">getBumpMod</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getOtherPlayer.cpp">getOtherPlayer</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getPlayTimerFullSeconds.cpp">getPlayTimerFullSeconds</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getPlayTimerMilli.cpp">getPlayTimerMilli</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getStickyGroup.cpp">getStickyGroup</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getTargetGroup.cpp">getTargetGroup</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/getTargetGroupOrigin.cpp">getTargetGroupOrigin</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/gravBumpPlayer.cpp">gravBumpPlayer</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/isGroupParentOf.cpp">isGroupParentOf</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/isPlayer2Button.cpp">isPlayer2Button</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/manualUpdateObjectColors.cpp">manualUpdateObjectColors</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/objectsCollided.cpp">objectsCollided</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/performMathRounding.cpp">performMathRounding</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/playerCircleCollision.cpp">playerCircleCollision</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/playerTookDamage.cpp">playerTookDamage</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/playGravityEffect.cpp">playGravityEffect</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/postUpdate.cpp">postUpdate</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/preResumeGame.cpp">preResumeGame</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/preUpdateVisibility.cpp">preUpdateVisibility</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/processCheckpoints.cpp">processCheckpoints</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/processReplayCheckpoint.cpp">processReplayCheckpoint</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/removeAllCheckpoints.cpp">removeAllCheckpoints</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/removeBackground.cpp">removeBackground</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/removeMiddleground.cpp">removeMiddleground</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/reorderObjectSection.cpp">reorderObjectSection</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/resetAudio.cpp">resetAudio</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/resetLevel.cpp">resetLevel</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/restoreDefaultGameplayOffsetX.cpp">restoreDefaultGameplayOffsetX</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/restoreDefaultGameplayOffsetY.cpp">restoreDefaultGameplayOffsetY</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/shakeCamera.cpp">shakeCamera</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/stopAllGroundActions.cpp">stopAllGroundActions</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/stopCameraShake.cpp">stopCameraShake</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/testTime.cpp">testTime</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleGlitter.cpp">toggleGlitter</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleGroundVisibility.cpp">toggleGroundVisibility</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleHideAttempts.cpp">toggleHideAttempts</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleInfoLabel.cpp">toggleInfoLabel</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleMGVisibility.cpp">toggleMGVisibility</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleMusicInPractice.cpp">toggleMusicInPractice</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/togglePlayerVisibility.cpp">togglePlayerVisibility</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/toggleProgressbar.cpp">toggleProgressbar</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/triggerGravityChange.cpp">triggerGravityChange</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/updateAttemptTime.cpp">updateAttemptTime</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/updateDebugDraw.cpp">updateDebugDraw</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/updateDisabledObjectsLastPos.cpp">updateDisabledObjectsLastPos</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/updateTimeLabel.cpp">updateTimeLabel</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/updateVerifyDamage.cpp">updateVerifyDamage</a></li>
-		<li><a href="./versions/2.2091/GJBaseGameLayer/updateVisibility.cpp">updateVisibility</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L17">playerTookDamage</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L19">addToSpeedObjects</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L21">updateDisabledObjectsLastPos</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L23">didRotateGameplay</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L25">checkForEnd</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L27">testTime</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L29">updateVerifyDamage</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L31">updateAttemptTime</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L33">activateEndTrigger</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L35">activatePlatformerEndTrigger</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L37">toggleGlitter</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L39">destroyPlayer</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L41">playGravityEffect</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L43">updateTimeLabel</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L45">checkSnapshot</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L47">toggleProgressbar</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L49">toggleInfoLabel</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L51">removeAllCheckpoints</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L53">toggleMusicInPractice</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L55">processCheckpoints</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L57">resetLevel</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L59">postUpdate</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L61">updateVisibility</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L63">manualUpdateObjectColors</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L65">checkSpawnAbuse</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L70">toggleGroundVisibility</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L72">toggleMGVisibility</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L74">toggleHideAttempts</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L76">flipArt</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L78">objectsCollided</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L83">removeBackground</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L91">removeMiddleground</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L99">asyncBGLoaded</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L105">asyncGLoaded</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L111">asyncMGLoaded</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L120">updateDebugDraw</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L369">playerCircleCollision</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L380">animateInGroundNew</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L382">stopAllGroundActions</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L388">getOtherPlayer</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L393">activateObjectControlTrigger</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L395">canTouchObject</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L413">getBumpMod</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L445">checkCollision</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L449">controlDynamicMoveCommand</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L454">triggerGravityChange</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L472">isGroupParentOf</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L479">getStickyGroup</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L484">getTargetGroup</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L490">getTargetGroupOrigin</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L496">reorderObjectSection</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L502">performMathRounding</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L516">togglePlayerVisibility</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L531">togglePlayerVisibility</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L537">restoreDefaultGameplayOffsetX</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L542">restoreDefaultGameplayOffsetY</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L547">preResumeGame</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L552">resetAudio</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L558">getPlayTimerMilli</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L563">getPlayTimerFullSeconds</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L568">addPoints</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L574">isPlayer2Button</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L579">processReplayCheckpoint</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L581">shakeCamera</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L593">stopCameraShake</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L598">limitCamera</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L611">applyShake</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L639">getActiveOrderSpawnObjects</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L653">activateCustomRing</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L676">addToObjectsToShow</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L688">gravBumpPlayer</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L713">activatedAudioTrigger</a></li>
+		<li><a href="./versions/2.2091/GJBaseGameLayer.cpp#L721">preUpdateVisibility</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>GJFlyGroundLayer ✔️</b>  (1)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/GJFlyGroundLayer/init.cpp">init</a></li>
+		<li><a href="./versions/2.2091/GJFlyGroundLayer.cpp#L5">init</a></li>
+	</ul>
+</details>
+<details>
+	<summary> <b>GJGroundLayer ✔️</b>  (23)</summary>
+	<ul>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L10">showGround</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L15">fadeOutGround</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L20">fadeInFinished</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L25">draw</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L27">fadeInGround</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L41">toggleVisible01</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L53">toggleVisible02</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L66">loadGroundSprites</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L102">updateGroundPos</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L108">updateGround01Color</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L120">updateGround02Color</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L134">createLine</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L172">init</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L259">create</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L272">updateGroundWidth</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L305">updateLineBlend</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L318">hideShadows</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L327">updateShadows</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L336">scaleGround</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L350">updateShadowXPos</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L365">deactivateGround</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L371">positionGround</a></li>
+		<li><a href="./versions/2.2091/GJGroundLayer.cpp#L376">getGroundY</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>GravityEffectSprite ✔️</b>  (3)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/GravityEffectSprite/draw.cpp">draw</a></li>
-		<li><a href="./versions/2.2091/GravityEffectSprite/init.cpp">init</a></li>
-		<li><a href="./versions/2.2091/GravityEffectSprite/updateSpritesColor.cpp">updateSpritesColor</a></li>
+		<li><a href="./versions/2.2091/GravityEffectSprite.cpp#L7">draw</a></li>
+		<li><a href="./versions/2.2091/GravityEffectSprite.cpp#L9">updateSpritesColor</a></li>
+		<li><a href="./versions/2.2091/GravityEffectSprite.cpp#L22">init</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>LevelEditorLayer</b>  (2)</summary>
+	<summary> <b>LevelEditorScene</b>  (3)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/LevelEditorLayer/forceShowSelectedObjects.cpp">forceShowSelectedObjects</a></li>
-		<li><a href="./versions/2.2091/LevelEditorLayer/updateVisibility.cpp">updateVisibility</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L11">triggerCompEffect</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L27">forceShowSelectedObjects</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L56">updateVisibility</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>PlayerFireBoostSprite ✔️</b>  (4)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/PlayerFireBoostSprite/animateFireIn.cpp">animateFireIn</a></li>
-		<li><a href="./versions/2.2091/PlayerFireBoostSprite/animateFireOut.cpp">animateFireOut</a></li>
-		<li><a href="./versions/2.2091/PlayerFireBoostSprite/init.cpp">init</a></li>
-		<li><a href="./versions/2.2091/PlayerFireBoostSprite/loopFireAnimation.cpp">loopFireAnimation</a></li>
+		<li><a href="./versions/2.2091/PlayerFireBoostSprite.cpp#L5">init</a></li>
+		<li><a href="./versions/2.2091/PlayerFireBoostSprite.cpp#L15">loopFireAnimation</a></li>
+		<li><a href="./versions/2.2091/PlayerFireBoostSprite.cpp#L28">animateFireIn</a></li>
+		<li><a href="./versions/2.2091/PlayerFireBoostSprite.cpp#L41">animateFireOut</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>PlayerObject</b>  (190)</summary>
+	<summary> <b>PlayerObject</b>  (205)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/PlayerObject/addAllParticles.cpp">addAllParticles</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/addToYVelocity.cpp">addToYVelocity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/animatePlatformerJump.cpp">animatePlatformerJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/animationFinished.cpp">animationFinished</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/boostPlayer.cpp">boostPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/bumpPlayer.cpp">bumpPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/buttonDown.cpp">buttonDown</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/canStickToGround.cpp">canStickToGround</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/checkSnapJumpToObject.cpp">checkSnapJumpToObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/collidedWithObject.cpp">collidedWithObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/collidedWithSlope.cpp">collidedWithSlope</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/collidedWithSlopeInternal.cpp">collidedWithSlopeInternal</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/convertToClosestRotation.cpp">convertToClosestRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/copyAttributes.cpp">copyAttributes</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/create.cpp">create</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/createFadeOutDartStreak.cpp">createFadeOutDartStreak</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/createRobot.cpp">createRobot</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/createSpider.cpp">createSpider</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/deactivateParticle.cpp">deactivateParticle</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/deactivateStreak.cpp">deactivateStreak</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/destroyFromHitHead.cpp">destroyFromHitHead</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/didHitHead.cpp">didHitHead</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/disableCustomGlowColor.cpp">disableCustomGlowColor</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/disablePlayerControls.cpp">disablePlayerControls</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/disableSwingFire.cpp">disableSwingFire</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/doReversePlayer.cpp">doReversePlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/enableCustomGlowColor.cpp">enableCustomGlowColor</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/exitPlatformerAnimateJump.cpp">exitPlatformerAnimateJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/fadeOutStreak2.cpp">fadeOutStreak2</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/flashPlayer.cpp">flashPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/flipGravity.cpp">flipGravity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/flipMod.cpp">flipMod</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/gameEventTriggered.cpp">gameEventTriggered</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getActiveMode.cpp">getActiveMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getCurrentXVelocity.cpp">getCurrentXVelocity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getModifiedSlopeYVel.cpp">getModifiedSlopeYVel</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getObjectRotation.cpp">getObjectRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getOldPosition.cpp">getOldPosition</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getOrientedBox.cpp">getOrientedBox</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getRealPosition.cpp">getRealPosition</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getSecondColor.cpp">getSecondColor</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/getYVelocity.cpp">getYVelocity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/gravityDown.cpp">gravityDown</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/gravityUp.cpp">gravityUp</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/handlePlayerCommand.cpp">handlePlayerCommand</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/handleRotatedCollisionInternal.cpp">handleRotatedCollisionInternal</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/handleRotatedObjectCollision.cpp">handleRotatedObjectCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/handleRotatedSlopeCollision.cpp">handleRotatedSlopeCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/hardFlipGravity.cpp">hardFlipGravity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/hitGround.cpp">hitGround</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/hitGroundNoJump.cpp">hitGroundNoJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/incrementJumps.cpp">incrementJumps</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isBoostValid.cpp">isBoostValid</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isFlying.cpp">isFlying</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isInBasicMode.cpp">isInBasicMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isInNormalMode.cpp">isInNormalMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isSafeFlip.cpp">isSafeFlip</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isSafeHeadTest.cpp">isSafeHeadTest</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isSafeMode.cpp">isSafeMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/isSafeSpiderFlip.cpp">isSafeSpiderFlip</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/levelFlipFinished.cpp">levelFlipFinished</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/levelFlipping.cpp">levelFlipping</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/levelWillFlip.cpp">levelWillFlip</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/limitDashRotation.cpp">limitDashRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/lockPlayer.cpp">lockPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/logValues.cpp">logValues</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/modeDidChange.cpp">modeDidChange</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/performSlideCheck.cpp">performSlideCheck</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playBumpEffect.cpp">playBumpEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playBurstEffect.cpp">playBurstEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playCompleteEffect.cpp">playCompleteEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playDynamicSpiderRun.cpp">playDynamicSpiderRun</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playerDestroyed.cpp">playerDestroyed</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playerIsFalling.cpp">playerIsFalling</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playerIsFallingBugged.cpp">playerIsFallingBugged</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playerIsMovingUp.cpp">playerIsMovingUp</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playerTeleported.cpp">playerTeleported</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playingEndEffect.cpp">playingEndEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playSpawnEffect.cpp">playSpawnEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/playSpiderDashEffect.cpp">playSpiderDashEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/preCollision.cpp">preCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/preSlopeCollision.cpp">preSlopeCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/propellPlayer.cpp">propellPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/pushDown.cpp">pushDown</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/pushPlayer.cpp">pushPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/redirectDash.cpp">redirectDash</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/releaseAllButtons.cpp">releaseAllButtons</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/releaseButton.cpp">releaseButton</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/removeAllParticles.cpp">removeAllParticles</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/removePendingCheckpoint.cpp">removePendingCheckpoint</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/removePlacedCheckpoint.cpp">removePlacedCheckpoint</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetAllParticles.cpp">resetAllParticles</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetCollisionLog.cpp">resetCollisionLog</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetCollisionValues.cpp">resetCollisionValues</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetPlayerIcon.cpp">resetPlayerIcon</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetStateVariables.cpp">resetStateVariables</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetStreak.cpp">resetStreak</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/resetTouchedRings.cpp">resetTouchedRings</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/reverseMod.cpp">reverseMod</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/reversePlayer.cpp">reversePlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/ringJump.cpp">ringJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/rotateGameplay.cpp">rotateGameplay</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/rotateGameplayObject.cpp">rotateGameplayObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/rotateGameplayOnly.cpp">rotateGameplayOnly</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/rotatePreSlopeObjects.cpp">rotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/runBallRotation.cpp">runBallRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/runBallRotation2.cpp">runBallRotation2</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/runNormalRotation.cpp">runNormalRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/runRotateAction.cpp">runRotateAction</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setColor.cpp">setColor</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setFlipX.cpp">setFlipX</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setFlipY.cpp">setFlipY</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setOpacity.cpp">setOpacity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setRotation.cpp">setRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setScale.cpp">setScale</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setScaleX.cpp">setScaleX</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setScaleY.cpp">setScaleY</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setSecondColor.cpp">setSecondColor</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setupStreak.cpp">setupStreak</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setVisible.cpp">setVisible</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/setYVelocity.cpp">setYVelocity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spawnCircle.cpp">spawnCircle</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spawnCircle2.cpp">spawnCircle2</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spawnDualCircle.cpp">spawnDualCircle</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spawnFromPlayer.cpp">spawnFromPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spawnPortalCircle.cpp">spawnPortalCircle</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/specialGroundHit.cpp">specialGroundHit</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/speedDown.cpp">speedDown</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/speedUp.cpp">speedUp</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spiderTestJump.cpp">spiderTestJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/spiderTestJumpInternal.cpp">spiderTestJumpInternal</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/stopBurstEffect.cpp">stopBurstEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/stopDashing.cpp">stopDashing</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/stopParticles.cpp">stopParticles</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/stopPlatformerJumpAnimation.cpp">stopPlatformerJumpAnimation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/stopRotation.cpp">stopRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/stopStreak2.cpp">stopStreak2</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/storeCollision.cpp">storeCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/switchedDirTo.cpp">switchedDirTo</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/switchedToMode.cpp">switchedToMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/testForMoving.cpp">testForMoving</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleBirdMode.cpp">toggleBirdMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleDartMode.cpp">toggleDartMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleFlyMode.cpp">toggleFlyMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleGhostEffect.cpp">toggleGhostEffect</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/togglePlatformerMode.cpp">togglePlatformerMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleRobotMode.cpp">toggleRobotMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleRollMode.cpp">toggleRollMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleSpiderMode.cpp">toggleSpiderMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleSwingMode.cpp">toggleSwingMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/toggleVisibility.cpp">toggleVisibility</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/touchedObject.cpp">touchedObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/unrotateGameplayObject.cpp">unrotateGameplayObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/unrotatePreSlopeObjects.cpp">unrotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateCheckpointMode.cpp">updateCheckpointMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateCollide.cpp">updateCollide</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateCollideBottom.cpp">updateCollideBottom</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateCollideLeft.cpp">updateCollideLeft</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateCollideRight.cpp">updateCollideRight</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateCollideTop.cpp">updateCollideTop</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateEffects.cpp">updateEffects</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateInternalActions.cpp">updateInternalActions</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateJumpVariables.cpp">updateJumpVariables</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateLastGroundObject.cpp">updateLastGroundObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerArt.cpp">updatePlayerArt</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerBirdFrame.cpp">updatePlayerBirdFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerDartFrame.cpp">updatePlayerDartFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerForce.cpp">updatePlayerForce</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerFrame.cpp">updatePlayerFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerJetpackFrame.cpp">updatePlayerJetpackFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerRobotFrame.cpp">updatePlayerRobotFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerRollFrame.cpp">updatePlayerRollFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerScale.cpp">updatePlayerScale</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerShipFrame.cpp">updatePlayerShipFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerSpiderFrame.cpp">updatePlayerSpiderFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerSpriteExtra.cpp">updatePlayerSpriteExtra</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updatePlayerSwingFrame.cpp">updatePlayerSwingFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateRobotAnimationSpeed.cpp">updateRobotAnimationSpeed</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateShipRotation.cpp">updateShipRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateShipSpriteExtra.cpp">updateShipSpriteExtra</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateSlopeRotation.cpp">updateSlopeRotation</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateSlopeYVelocity.cpp">updateSlopeYVelocity</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateStateVariables.cpp">updateStateVariables</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateStaticForce.cpp">updateStaticForce</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateStreaks.cpp">updateStreaks</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateSwingFire.cpp">updateSwingFire</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/updateTimeMod.cpp">updateTimeMod</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/usingWallLimitedMode.cpp">usingWallLimitedMode</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/yStartDown.cpp">yStartDown</a></li>
-		<li><a href="./versions/2.2091/PlayerObject/yStartUp.cpp">yStartUp</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L48">getOrientedBox</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L54">getObjectRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L62">boxCompMin</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L71">boxCompMax</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L80">boxCompMinX</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L89">boxCompMaxX</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L98">setScaleX</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L103">setScaleY</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L108">setScale</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L113">setVisible</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L119">setRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L124">setOpacity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L140">setFlipY</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L144">getRealPosition</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L149">deactivateParticle</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L157">stopBurstEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L162">setColor</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L171">setFlipX</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L182">spawnCircle</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L207">getFramesForStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L219">getFrameTimeForStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L229">getSettingsForStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L371">getSettingsForStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L376">updateStreakSettings</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L387">SquareDistance</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L392">togglePlatformerMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L397">addAllParticles</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L412">removeAllParticles</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L423">updateStreakBlend</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L440">updateStreaks</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L451">setYVelocity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L461">getYVelocity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L466">addToYVelocity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L471">getCurrentXVelocity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L479">updateEffects</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L484">getOldPosition</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L501">resetAllParticles</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L510">stopParticles</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L519">incrementJumps</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L527">exitPlatformerAnimateJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L550">stopPlatformerJumpAnimation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L568">stopRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L576">handlePlayerCommand</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L585">resetCollisionLog</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L607">storeCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L637">testForMoving</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L667">isBoostValid</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L689">getModifiedSlopeYVel</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L701">performSlideCheck</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L740">updateSlopeYVelocity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L745">resetCollisionValues</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L753">updateLastGroundObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L764">updateCollideBottom</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L783">updateCollideTop</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L802">updateCollideLeft</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L819">updateCollideRight</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L836">snapRotation360</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L854">limitDashRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L888">playSpawnEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L922">spawnCircle2</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L941">spawnPortalCircle</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L964">spawnDualCircle</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L990">removePlacedCheckpoint</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L999">buttonDown</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1008">createFadeOutDartStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1026">gameEventTriggered</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1032">flipMod</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1044">checkSnapJumpToObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1123">updateCollide</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1152">reverseMod</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1166">runBallRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1205">runBallRotation2</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1233">playerIsFalling</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1246">playerIsFallingBugged</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1260">playerIsMovingUp</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1268">canStickToGround</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1273">isFlying</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1278">convertToClosestRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1315">runNormalRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1333">runNormalRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1338">runRotateAction</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1354">updateShipRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1462">updateSlopeRotation</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1476">getActiveMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1487">disableSwingFire</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1499">levelFlipping</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1511">resetStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1525">playBurstEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1542">isInNormalMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1547">animatePlatformerJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1601">updatePlayerArt</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1657">rotateGameplayOnly</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1663">isInBasicMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1668">destroyFromHitHead</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1676">setSecondColor</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1684">flashPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1697">playSpiderDashEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1814">getSecondColor</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1819">enableCustomGlowColor</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1825">disableCustomGlowColor</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1830">updatePlayerSpriteExtra</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1842">updateShipSpriteExtra</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1853">toggleGhostEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1899">playBumpEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1938">pushPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1943">updatePlayerForce</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1966">updateStaticForce</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L1997">fadeOutStreak2</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2012">deactivateStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2024">levelWillFlip</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2030">stopStreak2</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2041">isSafeFlip</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2047">isSafeSpiderFlip</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2056">isSafeMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2062">isSafeHeadTest</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2073">pushDown</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2083">specialGroundHit</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2093">updatePlayerScale</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2100">resetPlayerIcon</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2135">placeStreakPoint</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2149">toggleVisibility</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2186">levelFlipFinished</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2206">doReversePlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2241">reversePlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2261">playerTeleported</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2268">usingWallLimitedMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2273">updateCheckpointMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2278">removePendingCheckpoint</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2290">updateJumpVariables</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2306">logValues</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2311">gravityUp</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2317">gravityDown</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2323">speedUp</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2329">speedDown</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2335">yStartUp</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2341">yStartDown</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2347">updateSwingFire</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2367">flipGravity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2426">hardFlipGravity</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2432">didHitHead</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2449">updateInternalActions</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2463">redirectDash</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2498">rotateGameplay</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2576">modeDidChange</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2582">playingEndEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2588">propellPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2618">boostPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2644">updatePlayerFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2667">updatePlayerRollFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2688">updatePlayerSwingFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2707">updatePlayerDartFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2726">updatePlayerShipFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2745">updatePlayerJetpackFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2764">updatePlayerBirdFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2785">playDynamicSpiderRun</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2808">stopDashing</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2898">playerDestroyed</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L2926">hitGround</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3048">hitGroundNoJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3061">toggleRobotMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3114">switchedToMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3131">toggleSpiderMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3185">toggleFlyMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3252">toggleBirdMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3305">toggleSwingMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3371">toggleDartMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3440">toggleRollMode</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3477">updateRobotAnimationSpeed</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3524">updateTimeMod</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3564">copyAttributes</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3590">spawnFromPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3631">updateStateVariables</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3646">resetStateVariables</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3661">resetTouchedRings</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3680">createRobot</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3721">updatePlayerRobotFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3726">createSpider</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3771">updatePlayerSpiderFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3776">preCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3821">preSlopeCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3956">collidedWithSlopeInternal</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4437">unrotateGameplayObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4457">unrotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4464">rotateGameplayObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4490">rotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4496">handleRotatedCollisionInternal</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4519">handleRotatedObjectCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4527">collidedWithObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4535">collidedWithObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4540">handleRotatedSlopeCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4545">collidedWithSlope</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4557">spiderTestJumpInternal</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4922">spiderTestJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4942">bumpPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4985">touchedObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5031">switchedDirTo</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5071">releaseButton</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5112">releaseAllButtons</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5120">lockPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5137">disablePlayerControls</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5151">string getFrameForStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5164">setupStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5252">create</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5274">ringJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5556">playCompleteEffect</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>PlayLayer</b>  (1)</summary>
+	<summary> <b>PlayScene</b>  (1)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/PlayLayer/screenFlipObject.cpp">screenFlipObject</a></li>
+		<li><a href="./versions/2.2091/PlayScene.cpp#L11">screenFlipObject</a></li>
 	</ul>
 </details>
 <details>
         <summary> <b>Other</b> (1)</summary>
         <ul>
-            <li><a href="./versions/2.2091/FreeFunctions.cpp">Free Functions</a></li>
+            <li><a href="./versions/2.2091/CustomFunctions.h">CustomFunctions</a></li>
         </ul>
     </details>
     
@@ -403,373 +462,378 @@ You should view the existing reconstructions on this repo to get an idea of the 
 <details>
 	<summary> <b>AnimatedShopKeeper ✔️</b>  (5)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/AnimatedShopKeeper/animationFinished.cpp">animationFinished</a></li>
-		<li><a href="./versions/2.2081/AnimatedShopKeeper/create.cpp">create</a></li>
-		<li><a href="./versions/2.2081/AnimatedShopKeeper/init.cpp">init</a></li>
-		<li><a href="./versions/2.2081/AnimatedShopKeeper/playReactAnimation.cpp">playReactAnimation</a></li>
-		<li><a href="./versions/2.2081/AnimatedShopKeeper/startAnimating.cpp">startAnimating</a></li>
+		<li><a href="./versions/2.2081/AnimatedShopKeeper.cpp#L5">init</a></li>
+		<li><a href="./versions/2.2081/AnimatedShopKeeper.cpp#L29">create</a></li>
+		<li><a href="./versions/2.2081/AnimatedShopKeeper.cpp#L43">startAnimating</a></li>
+		<li><a href="./versions/2.2081/AnimatedShopKeeper.cpp#L48">playReactAnimation</a></li>
+		<li><a href="./versions/2.2081/AnimatedShopKeeper.cpp#L64">animationFinished</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>AudioEffectsLayer</b>  (1)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/AudioEffectsLayer/audioStep.cpp">audioStep</a></li>
+		<li><a href="./versions/2.2081/AudioEffectsLayer.cpp#L13">audioStep</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>CCCircleWave ✔️</b>  (11)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/CCCircleWave/baseSetup.cpp">baseSetup</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/CCCircleWave.cpp">CCCircleWave</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/create.cpp">create</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/draw.cpp">draw</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/followObject.cpp">followObject</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/init.cpp">init</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/removeMeAndCleanup.cpp">removeMeAndCleanup</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/setPosition.cpp">setPosition</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/updatePosition.cpp">updatePosition</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/updateTweenAction.cpp">updateTweenAction</a></li>
-		<li><a href="./versions/2.2081/CCCircleWave/~CCCircleWave.cpp">~CCCircleWave</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L5">updatePosition</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L10">~CCCircleWave</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L15">setPosition</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L26">draw</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L54">removeMeAndCleanup</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L62">baseSetup</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L76">init</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L118">create</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L131">create</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L136">followObject</a></li>
+		<li><a href="./versions/2.2081/CCCircleWave.cpp#L150">updateTweenAction</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>CCCircleWaveDelegate ✔️</b>  (1)</summary>
+	<summary> <b>EditorUI</b>  (2)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/CCCircleWaveDelegate/circleWaveWillBeRemoved.cpp">circleWaveWillBeRemoved</a></li>
+		<li><a href="./versions/2.2081/EditorUI.cpp#L6">deselectObject</a></li>
+		<li><a href="./versions/2.2081/EditorUI.cpp#L25">deselectObject</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>EditorUI</b>  (1)</summary>
+	<summary> <b>GameLevelManager</b>  (2)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/EditorUI/deselectObject.cpp">deselectObject</a></li>
-	</ul>
-</details>
-<details>
-	<summary> <b>GameLevelManager</b>  (1)</summary>
-	<ul>
-		<li><a href="./versions/2.2081/GameLevelManager/downloadLevel.cpp">downloadLevel</a></li>
-	</ul>
-</details>
-<details>
-	<summary> <b>GameObject</b>  (6)</summary>
-	<ul>
-		<li><a href="./versions/2.2081/GameObject/createAndAddParticle.cpp">createAndAddParticle</a></li>
-		<li><a href="./versions/2.2081/GameObject/getObjectRect.cpp">getObjectRect</a></li>
-		<li><a href="./versions/2.2081/GameObject/getObjectRect2.cpp">getObjectRect2</a></li>
-		<li><a href="./versions/2.2081/GameObject/getObjectRectDirty.cpp">getObjectRectDirty</a></li>
-		<li><a href="./versions/2.2081/GameObject/getObjectRectPointer.cpp">getObjectRectPointer</a></li>
-		<li><a href="./versions/2.2081/GameObject/slopeYPos.cpp">slopeYPos</a></li>
+		<li><a href="./versions/2.2081/GameLevelManager.cpp#L5">string gen_random</a></li>
+		<li><a href="./versions/2.2081/GameLevelManager.cpp#L27">downloadLevel</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>GJBaseGameLayer</b>  (7)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/bumpPlayer.cpp">bumpPlayer</a></li>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/collisionCheckObjects.cpp">collisionCheckObjects</a></li>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/createBackground.cpp">createBackground</a></li>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/objectIntersectsCircle.cpp">objectIntersectsCircle</a></li>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/playerCircleCollision.cpp">playerCircleCollision</a></li>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/playerIntersectsCircle.cpp">playerIntersectsCircle</a></li>
-		<li><a href="./versions/2.2081/GJBaseGameLayer/updateCameraBGArt.cpp">updateCameraBGArt</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L13">bumpPlayer</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L38">collisionCheckObjects</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L462">createBackground</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L531">objectIntersectsCircle</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L557">playerCircleCollision</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L568">playerIntersectsCircle</a></li>
+		<li><a href="./versions/2.2081/GJBaseGameLayer.cpp#L580">updateCameraBGArt</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>GJFlyGroundLayer ✔️</b>  (1)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/GJFlyGroundLayer/init.cpp">init</a></li>
+		<li><a href="./versions/2.2081/GJFlyGroundLayer.cpp#L5">init</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>GJGroundLayer ✔️</b>  (23)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/GJGroundLayer/create.cpp">create</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/createLine.cpp">createLine</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/deactivateGround.cpp">deactivateGround</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/draw.cpp">draw</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/fadeInFinished.cpp">fadeInFinished</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/fadeInGround.cpp">fadeInGround</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/fadeOutGround.cpp">fadeOutGround</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/getGroundY.cpp">getGroundY</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/hideShadows.cpp">hideShadows</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/init.cpp">init</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/loadGroundSprites.cpp">loadGroundSprites</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/positionGround.cpp">positionGround</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/scaleGround.cpp">scaleGround</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/showGround.cpp">showGround</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/toggleVisible01.cpp">toggleVisible01</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/toggleVisible02.cpp">toggleVisible02</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateGround01Color.cpp">updateGround01Color</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateGround02Color.cpp">updateGround02Color</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateGroundPos.cpp">updateGroundPos</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateGroundWidth.cpp">updateGroundWidth</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateLineBlend.cpp">updateLineBlend</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateShadows.cpp">updateShadows</a></li>
-		<li><a href="./versions/2.2081/GJGroundLayer/updateShadowXPos.cpp">updateShadowXPos</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L10">showGround</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L15">fadeOutGround</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L20">fadeInFinished</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L25">draw</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L27">fadeInGround</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L41">toggleVisible01</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L53">toggleVisible02</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L66">loadGroundSprites</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L102">updateGroundPos</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L108">updateGround01Color</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L120">updateGround02Color</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L134">createLine</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L172">init</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L259">create</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L272">updateGroundWidth</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L305">updateLineBlend</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L318">hideShadows</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L327">updateShadows</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L336">scaleGround</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L350">updateShadowXPos</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L365">deactivateGround</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L371">positionGround</a></li>
+		<li><a href="./versions/2.2081/GJGroundLayer.cpp#L376">getGroundY</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>HardStreak</b>  (13)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/HardStreak/addPoint.cpp">addPoint</a></li>
-		<li><a href="./versions/2.2081/HardStreak/clearAboveXPos.cpp">clearAboveXPos</a></li>
-		<li><a href="./versions/2.2081/HardStreak/clearBehindXPos.cpp">clearBehindXPos</a></li>
-		<li><a href="./versions/2.2081/HardStreak/firstSetup.cpp">firstSetup</a></li>
-		<li><a href="./versions/2.2081/HardStreak/HardStreak.cpp">HardStreak</a></li>
-		<li><a href="./versions/2.2081/HardStreak/init.cpp">init</a></li>
-		<li><a href="./versions/2.2081/HardStreak/normalizeAngle.cpp">normalizeAngle</a></li>
-		<li><a href="./versions/2.2081/HardStreak/quadCornerOffset.cpp">quadCornerOffset</a></li>
-		<li><a href="./versions/2.2081/HardStreak/reset.cpp">reset</a></li>
-		<li><a href="./versions/2.2081/HardStreak/resumeStroke.cpp">resumeStroke</a></li>
-		<li><a href="./versions/2.2081/HardStreak/scheduleAutoUpdate.cpp">scheduleAutoUpdate</a></li>
-		<li><a href="./versions/2.2081/HardStreak/stopStroke.cpp">stopStroke</a></li>
-		<li><a href="./versions/2.2081/HardStreak/updateStroke.cpp">updateStroke</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L5">~HardStreak</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L10">scheduleAutoUpdate</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L15">reset</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L21">stopStroke</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L28">clearBehindXPos</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L37">clearAboveXPos</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L46">normalizeAngle</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L54">quadCornerOffset</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L66">addPoint</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L73">updateStroke</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L207">resumeStroke</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L212">firstSetup</a></li>
+		<li><a href="./versions/2.2081/HardStreak.cpp#L221">init</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>LevelEditorLayer</b>  (2)</summary>
+	<summary> <b>LevelEditorScene</b>  (2)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/LevelEditorLayer/addObjectFromVector.cpp">addObjectFromVector</a></li>
-		<li><a href="./versions/2.2081/LevelEditorLayer/updateVisibility.cpp">updateVisibility</a></li>
+		<li><a href="./versions/2.2081/LevelEditorScene.cpp#L5">addObjectFromVector</a></li>
+		<li><a href="./versions/2.2081/LevelEditorScene.cpp#L26">updateVisibility</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>LevelInfoLayer</b>  (6)</summary>
+	<summary> <b>LevelInfoScene</b>  (6)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/LevelInfoLayer/loadLevelStep.cpp">loadLevelStep</a></li>
-		<li><a href="./versions/2.2081/LevelInfoLayer/onPlay.cpp">onPlay</a></li>
-		<li><a href="./versions/2.2081/LevelInfoLayer/playStep2.cpp">playStep2</a></li>
-		<li><a href="./versions/2.2081/LevelInfoLayer/playStep3.cpp">playStep3</a></li>
-		<li><a href="./versions/2.2081/LevelInfoLayer/playStep4.cpp">playStep4</a></li>
-		<li><a href="./versions/2.2081/LevelInfoLayer/showSongWarning.cpp">showSongWarning</a></li>
+		<li><a href="./versions/2.2081/LevelInfoScene.cpp#L7">loadLevelStep</a></li>
+		<li><a href="./versions/2.2081/LevelInfoScene.cpp#L24">onPlay</a></li>
+		<li><a href="./versions/2.2081/LevelInfoScene.cpp#L169">playStep2</a></li>
+		<li><a href="./versions/2.2081/LevelInfoScene.cpp#L188">playStep3</a></li>
+		<li><a href="./versions/2.2081/LevelInfoScene.cpp#L205">playStep4</a></li>
+		<li><a href="./versions/2.2081/LevelInfoScene.cpp#L219">showSongWarning</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>ObjectToolbox</b>  (1)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/ObjectToolbox/init.cpp">init</a></li>
+		<li><a href="./versions/2.2081/ObjectToolbox.cpp#L8">init</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>PlayerObject</b>  (197)</summary>
+	<summary> <b>PlayerObject</b>  (217)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/PlayerObject/activateStreak.cpp">activateStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/addAllParticles.cpp">addAllParticles</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/addToTouchedRings.cpp">addToTouchedRings</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/addToYVelocity.cpp">addToYVelocity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/animatePlatformerJump.cpp">animatePlatformerJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/animationFinished.cpp">animationFinished</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/boostPlayer.cpp">boostPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/bumpPlayer.cpp">bumpPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/buttonDown.cpp">buttonDown</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/canStickToGround.cpp">canStickToGround</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/checkSnapJumpToObject.cpp">checkSnapJumpToObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/collidedWithObject.cpp">collidedWithObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/collidedWithSlope.cpp">collidedWithSlope</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/collidedWithSlopeInternal.cpp">collidedWithSlopeInternal</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/convertToClosestRotation.cpp">convertToClosestRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/copyAttributes.cpp">copyAttributes</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/create.cpp">create</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/createFadeOutDartStreak.cpp">createFadeOutDartStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/createRobot.cpp">createRobot</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/createSpider.cpp">createSpider</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/deactivateParticle.cpp">deactivateParticle</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/deactivateStreak.cpp">deactivateStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/destroyFromHitHead.cpp">destroyFromHitHead</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/didHitHead.cpp">didHitHead</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/disableCustomGlowColor.cpp">disableCustomGlowColor</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/disablePlayerControls.cpp">disablePlayerControls</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/disableSwingFire.cpp">disableSwingFire</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/doReversePlayer.cpp">doReversePlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/enableCustomGlowColor.cpp">enableCustomGlowColor</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/exitPlatformerAnimateJump.cpp">exitPlatformerAnimateJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/fadeOutStreak2.cpp">fadeOutStreak2</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/flashPlayer.cpp">flashPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/flipGravity.cpp">flipGravity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/flipMod.cpp">flipMod</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/gameEventTriggered.cpp">gameEventTriggered</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getActiveMode.cpp">getActiveMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getCurrentXVelocity.cpp">getCurrentXVelocity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getModifiedSlopeYVel.cpp">getModifiedSlopeYVel</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getObjectRotation.cpp">getObjectRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getOldPosition.cpp">getOldPosition</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getOrientedBox.cpp">getOrientedBox</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getRealPosition.cpp">getRealPosition</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getSecondColor.cpp">getSecondColor</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/getYVelocity.cpp">getYVelocity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/gravityDown.cpp">gravityDown</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/gravityUp.cpp">gravityUp</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/handlePlayerCommand.cpp">handlePlayerCommand</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/handleRotatedCollisionInternal.cpp">handleRotatedCollisionInternal</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/handleRotatedObjectCollision.cpp">handleRotatedObjectCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/handleRotatedSlopeCollision.cpp">handleRotatedSlopeCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/hardFlipGravity.cpp">hardFlipGravity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/hitGroundNoJump.cpp">hitGroundNoJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/incrementJumps.cpp">incrementJumps</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isBoostValid.cpp">isBoostValid</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isFlying.cpp">isFlying</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isInBasicMode.cpp">isInBasicMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isInNormalMode.cpp">isInNormalMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isSafeFlip.cpp">isSafeFlip</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isSafeHeadTest.cpp">isSafeHeadTest</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isSafeMode.cpp">isSafeMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/isSafeSpiderFlip.cpp">isSafeSpiderFlip</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/levelFlipFinished.cpp">levelFlipFinished</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/levelFlipping.cpp">levelFlipping</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/levelWillFlip.cpp">levelWillFlip</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/limitDashRotation.cpp">limitDashRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/lockPlayer.cpp">lockPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/logValues.cpp">logValues</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/modeDidChange.cpp">modeDidChange</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/placeStreakPoint.cpp">placeStreakPoint</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playBumpEffect.cpp">playBumpEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playBurstEffect.cpp">playBurstEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playCompleteEffect.cpp">playCompleteEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playDynamicSpiderRun.cpp">playDynamicSpiderRun</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playerDestroyed.cpp">playerDestroyed</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playerIsFalling.cpp">playerIsFalling</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playerIsFallingBugged.cpp">playerIsFallingBugged</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playerIsMovingUp.cpp">playerIsMovingUp</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playerTeleported.cpp">playerTeleported</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playingEndEffect.cpp">playingEndEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/playSpawnEffect.cpp">playSpawnEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/preCollision.cpp">preCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/preSlopeCollision.cpp">preSlopeCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/propellPlayer.cpp">propellPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/pushDown.cpp">pushDown</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/pushPlayer.cpp">pushPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/redirectDash.cpp">redirectDash</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/releaseAllButtons.cpp">releaseAllButtons</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/releaseButton.cpp">releaseButton</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/removeAllParticles.cpp">removeAllParticles</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/removePendingCheckpoint.cpp">removePendingCheckpoint</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/removePlacedCheckpoint.cpp">removePlacedCheckpoint</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetAllParticles.cpp">resetAllParticles</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetCollisionLog.cpp">resetCollisionLog</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetCollisionValues.cpp">resetCollisionValues</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetPlayerIcon.cpp">resetPlayerIcon</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetStateVariables.cpp">resetStateVariables</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetStreak.cpp">resetStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/resetTouchedRings.cpp">resetTouchedRings</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/reverseMod.cpp">reverseMod</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/reversePlayer.cpp">reversePlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/ringJump.cpp">ringJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/rotateGameplay.cpp">rotateGameplay</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/rotateGameplayObject.cpp">rotateGameplayObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/rotateGameplayOnly.cpp">rotateGameplayOnly</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/rotatePreSlopeObjects.cpp">rotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/runBallRotation.cpp">runBallRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/runBallRotation2.cpp">runBallRotation2</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/runNormalRotation.cpp">runNormalRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/runRotateAction.cpp">runRotateAction</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setColor.cpp">setColor</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setFlipX.cpp">setFlipX</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setFlipY.cpp">setFlipY</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setOpacity.cpp">setOpacity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setRotation.cpp">setRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setScale.cpp">setScale</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setScaleX.cpp">setScaleX</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setScaleY.cpp">setScaleY</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setSecondColor.cpp">setSecondColor</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setupStreak.cpp">setupStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setVisible.cpp">setVisible</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/setYVelocity.cpp">setYVelocity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spawnCircle.cpp">spawnCircle</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spawnCircle2.cpp">spawnCircle2</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spawnDualCircle.cpp">spawnDualCircle</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spawnFromPlayer.cpp">spawnFromPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spawnPortalCircle.cpp">spawnPortalCircle</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spawnScaleCircle.cpp">spawnScaleCircle</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/specialGroundHit.cpp">specialGroundHit</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/speedDown.cpp">speedDown</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/speedUp.cpp">speedUp</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/spiderTestJump.cpp">spiderTestJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/startDashing.cpp">startDashing</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/stopBurstEffect.cpp">stopBurstEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/stopDashing.cpp">stopDashing</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/stopParticles.cpp">stopParticles</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/stopPlatformerJumpAnimation.cpp">stopPlatformerJumpAnimation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/stopRotation.cpp">stopRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/stopStreak2.cpp">stopStreak2</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/storeCollision.cpp">storeCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/switchedToMode.cpp">switchedToMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/testForMoving.cpp">testForMoving</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleBirdMode.cpp">toggleBirdMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleDartMode.cpp">toggleDartMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleFlyMode.cpp">toggleFlyMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleGhostEffect.cpp">toggleGhostEffect</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/togglePlatformerMode.cpp">togglePlatformerMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/togglePlayerScale.cpp">togglePlayerScale</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleRobotMode.cpp">toggleRobotMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleRollMode.cpp">toggleRollMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleSpiderMode.cpp">toggleSpiderMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleSwingMode.cpp">toggleSwingMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/toggleVisibility.cpp">toggleVisibility</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/touchedObject.cpp">touchedObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/unrotateGameplayObject.cpp">unrotateGameplayObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/unrotatePreSlopeObjects.cpp">unrotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/update.cpp">update</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateCheckpointMode.cpp">updateCheckpointMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateCollide.cpp">updateCollide</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateCollideBottom.cpp">updateCollideBottom</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateCollideLeft.cpp">updateCollideLeft</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateCollideRight.cpp">updateCollideRight</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateCollideTop.cpp">updateCollideTop</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateDashAnimation.cpp">updateDashAnimation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateDashArt.cpp">updateDashArt</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateEffects.cpp">updateEffects</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateInternalActions.cpp">updateInternalActions</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateJump.cpp">updateJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateJumpVariables.cpp">updateJumpVariables</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateLastGroundObject.cpp">updateLastGroundObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerArt.cpp">updatePlayerArt</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerBirdFrame.cpp">updatePlayerBirdFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerDartFrame.cpp">updatePlayerDartFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerForce.cpp">updatePlayerForce</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerFrame.cpp">updatePlayerFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerJetpackFrame.cpp">updatePlayerJetpackFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerRobotFrame.cpp">updatePlayerRobotFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerRollFrame.cpp">updatePlayerRollFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerScale.cpp">updatePlayerScale</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerShipFrame.cpp">updatePlayerShipFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerSpiderFrame.cpp">updatePlayerSpiderFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerSpriteExtra.cpp">updatePlayerSpriteExtra</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updatePlayerSwingFrame.cpp">updatePlayerSwingFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateRobotAnimationSpeed.cpp">updateRobotAnimationSpeed</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateRotation.cpp">updateRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateShipRotation.cpp">updateShipRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateShipSpriteExtra.cpp">updateShipSpriteExtra</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateSlopeRotation.cpp">updateSlopeRotation</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateSlopeYVelocity.cpp">updateSlopeYVelocity</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateSpecial.cpp">updateSpecial</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateStaticForce.cpp">updateStaticForce</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateStreakBlend.cpp">updateStreakBlend</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateStreaks.cpp">updateStreaks</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateSwingFire.cpp">updateSwingFire</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/updateTimeMod.cpp">updateTimeMod</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/usingWallLimitedMode.cpp">usingWallLimitedMode</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/yStartDown.cpp">yStartDown</a></li>
-		<li><a href="./versions/2.2081/PlayerObject/yStartUp.cpp">yStartUp</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L48">getOrientedBox</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L54">getObjectRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L62">boxCompMin</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L71">boxCompMax</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L80">boxCompMinX</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L89">boxCompMaxX</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L98">setScaleX</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L103">setScaleY</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L108">setScale</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L113">setVisible</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L119">setRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L124">setOpacity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L140">setFlipY</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L144">getRealPosition</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L149">deactivateParticle</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L157">stopBurstEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L162">setColor</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L171">setFlipX</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L182">spawnCircle</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L207">getFramesForStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L219">getFrameTimeForStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L229">getSettingsForStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L371">getSettingsForStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L376">updateStreakSettings</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L387">SquareDistance</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L392">togglePlatformerMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L397">addAllParticles</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L412">removeAllParticles</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L423">updateStreakBlend</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L440">updateStreaks</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L451">setYVelocity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L461">getYVelocity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L466">addToYVelocity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L471">getCurrentXVelocity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L479">updateSpecial</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L490">updateEffects</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L495">getOldPosition</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L512">resetAllParticles</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L521">stopParticles</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L530">incrementJumps</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L538">exitPlatformerAnimateJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L561">stopPlatformerJumpAnimation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L579">stopRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L587">handlePlayerCommand</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L596">resetCollisionLog</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L618">storeCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L648">testForMoving</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L678">isBoostValid</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L700">getModifiedSlopeYVel</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L712">performSlideCheck</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L751">updateSlopeYVelocity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L756">resetCollisionValues</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L764">updateLastGroundObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L775">updateCollideBottom</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L794">updateCollideTop</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L813">updateCollideLeft</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L830">updateCollideRight</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L847">snapRotation360</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L865">limitDashRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L894">updateDashAnimation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L926">playSpawnEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L960">spawnCircle2</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L979">spawnPortalCircle</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1002">spawnScaleCircle</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1042">spawnDualCircle</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1068">removePlacedCheckpoint</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1077">buttonDown</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1086">createFadeOutDartStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1104">gameEventTriggered</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1110">flipMod</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1122">checkSnapJumpToObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1201">updateCollide</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1230">reverseMod</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1244">runBallRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1283">runBallRotation2</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1311">playerIsFalling</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1324">playerIsFallingBugged</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1338">playerIsMovingUp</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1346">canStickToGround</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1351">isFlying</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1356">convertToClosestRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1393">runNormalRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1411">runNormalRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1416">runRotateAction</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1432">updateShipRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1534">updateRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1567">updateSlopeRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1584">updateRotation</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1624">getActiveMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1635">disableSwingFire</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1647">levelFlipping</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1659">resetStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1673">playBurstEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1690">isInNormalMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1695">animatePlatformerJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1749">updatePlayerArt</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1805">rotateGameplayOnly</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1811">isInBasicMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1816">destroyFromHitHead</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1824">setSecondColor</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1832">flashPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1845">playSpiderDashEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1962">getSecondColor</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1967">enableCustomGlowColor</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1973">disableCustomGlowColor</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1978">updatePlayerSpriteExtra</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L1990">updateShipSpriteExtra</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2001">toggleGhostEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2047">playBumpEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2086">pushPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2091">updatePlayerForce</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2114">updateStaticForce</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2145">fadeOutStreak2</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2160">deactivateStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2172">levelWillFlip</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2178">stopStreak2</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2185">activateStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2205">isSafeFlip</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2211">isSafeSpiderFlip</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2220">isSafeMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2226">isSafeHeadTest</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2237">pushDown</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2247">specialGroundHit</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2257">updatePlayerScale</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2264">resetPlayerIcon</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2299">placeStreakPoint</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2313">toggleVisibility</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2350">levelFlipFinished</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2370">doReversePlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2405">reversePlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2425">playerTeleported</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2432">usingWallLimitedMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2437">updateCheckpointMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2442">removePendingCheckpoint</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2454">updateJumpVariables</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2470">logValues</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2475">gravityUp</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2481">gravityDown</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2487">speedUp</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2493">speedDown</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2499">yStartUp</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2505">yStartDown</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2511">updateSwingFire</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2531">flipGravity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2590">hardFlipGravity</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2596">didHitHead</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2613">updateInternalActions</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2618">updateDashArt</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2720">redirectDash</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2755">startDashing</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2910">rotateGameplay</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2988">modeDidChange</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L2994">playingEndEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3000">propellPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3030">boostPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3056">updatePlayerFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3079">updatePlayerRollFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3100">updatePlayerSwingFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3119">updatePlayerDartFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3138">updatePlayerShipFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3157">updatePlayerJetpackFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3176">updatePlayerBirdFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3197">playDynamicSpiderRun</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3220">stopDashing</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3310">playerDestroyed</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3338">hitGround</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3460">hitGroundNoJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3473">toggleRobotMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3526">switchedToMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3543">toggleSpiderMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3597">toggleFlyMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3664">toggleBirdMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3717">toggleSwingMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3783">toggleDartMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3852">toggleRollMode</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3889">updateRobotAnimationSpeed</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L3929">togglePlayerScale</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4031">updateTimeMod</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4071">copyAttributes</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4097">spawnFromPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4138">updateStateVariables</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4153">resetStateVariables</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4168">resetTouchedRings</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4187">createRobot</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4228">updatePlayerRobotFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4233">createSpider</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4278">updatePlayerSpiderFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4283">preCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4328">preSlopeCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4463">collidedWithSlopeInternal</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4944">unrotateGameplayObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4964">unrotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4971">rotateGameplayObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4997">rotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5003">handleRotatedCollisionInternal</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5026">handleRotatedObjectCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5034">collidedWithObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5042">collidedWithObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5047">handleRotatedSlopeCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5052">collidedWithSlope</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5064">spiderTestJumpInternal</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5429">spiderTestJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5454">updateJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5863">bumpPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5906">touchedObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5952">switchedDirTo</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5992">releaseButton</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6033">releaseAllButtons</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6041">lockPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6058">disablePlayerControls</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6072">string getFrameForStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6085">setupStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6173">create</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6187">update</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6521">addToTouchedRings</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6540">ringJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6822">playCompleteEffect</a></li>
 	</ul>
 </details>
 <details>
-	<summary> <b>PlayLayer</b>  (3)</summary>
+	<summary> <b>PlayScene</b>  (3)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/PlayLayer/circleWaveWillBeRemoved.cpp">circleWaveWillBeRemoved</a></li>
-		<li><a href="./versions/2.2081/PlayLayer/getRelativeModNew.cpp">getRelativeModNew</a></li>
-		<li><a href="./versions/2.2081/PlayLayer/updateVisibility.cpp">updateVisibility</a></li>
+		<li><a href="./versions/2.2081/PlayScene.cpp#L8">circleWaveWillBeRemoved</a></li>
+		<li><a href="./versions/2.2081/PlayScene.cpp#L13">getRelativeModNew</a></li>
+		<li><a href="./versions/2.2081/PlayScene.cpp#L33">updateVisibility</a></li>
 	</ul>
 </details>
 <details>
 	<summary> <b>RingObject</b>  (2)</summary>
 	<ul>
-		<li><a href="./versions/2.2081/RingObject/powerOnObject.cpp">powerOnObject</a></li>
-		<li><a href="./versions/2.2081/RingObject/spawnCircle.cpp">spawnCircle</a></li>
+		<li><a href="./versions/2.2081/RingObject.cpp#L3">powerOnObject</a></li>
+		<li><a href="./versions/2.2081/RingObject.cpp#L16">spawnCircle</a></li>
 	</ul>
 </details>
 <details>
         <summary> <b>Other</b> (1)</summary>
         <ul>
-            <li><a href="./versions/2.2081/FreeFunctions.cpp">Free Functions</a></li>
+            <li><a href="./versions/2.2081/CustomFunctions.h">CustomFunctions</a></li>
         </ul>
     </details>
     

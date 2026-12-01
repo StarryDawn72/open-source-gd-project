@@ -1,8 +1,11 @@
-#include "../macros.h"
-
- 
 #include "GJGroundLayer.h"
 
+using namespace cocos2d;
+
+#define kTagGroundShadowLeft 0
+#define kTagGroundShadowRight 1
+#define kTagGroundLine 2
+#define kTagGroundFade 3
 
 void GJGroundLayer::showGround()
 {
@@ -19,21 +22,20 @@ void GJGroundLayer::fadeInFinished()
     m_showGround = true;
 }
 
-void GJGroundLayer::draw()
-{
-    
-}
+void GJGroundLayer::draw() {}
 
 void GJGroundLayer::fadeInGround(float duration)
 {
     stopActionByTag(kTagGroundFade);
+    
+    CCSequence* seq = CCSequence::create(
+        CCDelayTime::create(duration),
+        CCCallFunc::create(this, callfunc_selector(GJGroundLayer::fadeInFinished)),
+        NULL
+    );
 
-    CCDelayTime* delay = CCDelayTime::create(duration);
-    CCCallFunc* finishCall = CCCallFunc::create(this, callfunc_selector(GJGroundLayer::fadeInFinished));
-    CCSequence* action = CCSequence::create(finishCall, NULL); // Not a bug in the reconstruction
-
-    action->setTag(kTagGroundFade);
-    runAction(action);
+    seq->setTag(kTagGroundFade);
+    runAction(seq);
 }
 
 void GJGroundLayer::toggleVisible01(bool visible)

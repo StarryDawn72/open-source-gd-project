@@ -1,5 +1,7 @@
 #include "CCCircleWave.h"
 
+using namespace cocos2d;
+
 void CCCircleWave::updatePosition(float dt)
 {
 	if (m_target) setPosition(m_target->getPosition());
@@ -16,6 +18,11 @@ void CCCircleWave::setPosition(const CCPoint& position)
     m_position = position;
 }
 
+/*
+	CCNode::draw override. Uses the current drawn
+	radius to choose from a set of hard coded LOD's
+	every draw call.
+*/
 void CCCircleWave::draw()
 {
 	if (m_blendAdditive)
@@ -36,9 +43,9 @@ void CCCircleWave::draw()
 	else                        segments = 50;
 
 	if (m_circleMode == CircleMode::Outline)
-		ccDrawCircle(m_position, m_radius, 0.0, segments, false);
+		ccDrawCircle(m_position, m_radius, 0, segments, false);
 	else
-		ccDrawFilledCircle(m_position, m_radius, 0.0, segments);
+		ccDrawFilledCircle(m_position, m_radius, 0, segments);
 
 	if (m_blendAdditive)
 		ccGLBlendFunc(GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
@@ -52,83 +59,59 @@ void CCCircleWave::removeMeAndCleanup()
     CCNode::removeMeAndCleanup();
 }
 
-void CCCircleWave::updateTweenAction(float value, const char *key)
-{
-	std::string keyString = std::string(key);
-
-	if (keyString == "opacity") m_opacity = value;
-	else if (keyString == "radius") m_radius = value;
-
-	if (m_target) setPosition(m_target->getPosition());
-}
-
-CCCircleWave::CCCircleWave()
-{
-	m_target = nullptr;
-    m_width = 0.0f;
-    m_radius = 0.0f;
-    m_opacity = 0.0f;
-    m_circleMode = CircleMode::Filled;
-    m_lineWidth = 0;
-    m_opacityMod = 0.0;
-    m_blendAdditive = 0;
-    m_delegate = nullptr;
-}
-
 void CCCircleWave::baseSetup(float radius)
 {
+    m_radius = radius;
+    m_opacity = 255.0f;
+    m_opacityMod = 1.0f;
     m_color.r = 255;
     m_color.g = 255;
     m_color.b = 255;
     m_lineWidth = 2;
-    m_blendAdditive = true;
     m_circleMode = CircleMode::Filled;
-    m_radius = radius;
-    m_target = nullptr;
-    m_opacity = 255.0f;
-    m_opacityMod = 1.0f;
+    m_target = NULL;
+    m_blendAdditive = true;
 }
 
 bool CCCircleWave::init(float startRadius, float endRadius, float duration, bool fadeIn, bool easeOut)
 {
 	baseSetup(startRadius);
-	CCAction* waveAction;
+	CCAction* action;
 
-	// 1. Fade in and out over duration seconds.
+	// fade in and out over duration seconds.
 	if (fadeIn) {
 		m_opacity = 0.0f;
 
-		auto radiusTween = CCActionTween::create(duration, "radius", m_radius, endRadius);
-
-		auto fadeInTween = CCActionTween::create(duration * 0.5f, "opacity", m_opacity, 255.0f);
-		auto fadeOutTween = CCActionTween::create(duration * 0.5f, "opacity", 255.0f, 0.0f);
-		auto cleanupAction = CCCallFunc::create(this, callfunc_selector(CCCircleWave::removeMeAndCleanup));
-
-		auto waveSequence = CCSequence::create(fadeInTween, fadeOutTween, cleanupAction, nullptr);
-		waveAction = CCSpawn::create(radiusTween, waveSequence, nullptr);
+        action = CCSpawn::create(
+            CCActionTween::create(duration, "radius", m_radius, endRadius),
+            CCSequence::create(
+                CCActionTween::create(duration * 0.5f, "opacity", m_opacity, 255.0f),
+                CCActionTween::create(duration * 0.5f, "opacity", 255.0f, 0.0f),
+                CCCallFunc::create(this, callfunc_selector(CCCircleWave::removeMeAndCleanup)),
+                NULL
+            ),
+            NULL
+        );
 	}
-	// 2. Fade out only.
-	else {
-		m_opacity = 255.0f;
+	else { // fade out only.
 
 		CCActionInterval* radiusTween = CCActionTween::create(duration, "radius", m_radius, endRadius);
 		CCActionInterval* opacityTween = CCActionTween::create(duration, "opacity", m_opacity, 0.0f);
 
 		if (easeOut) {
-			// Ease the radius and fade tweens if the "easeOut" parameter is true
-
+			// ease the radius and fade tweens if the "easeOut" parameter is true
 			radiusTween = CCEaseOut::create(radiusTween, 2.0f);
-			auto fadeOutTween = CCActionTween::create(duration, "opacity", m_opacity, 0.0f);
-			opacityTween = CCEaseOut::create(fadeOutTween, 2.0f);
+			opacityTween = CCEaseOut::create(CCActionTween::create(duration, "opacity", m_opacity, 0.0f), 2.0f);
 		}
 
-		auto spawnAction = CCSpawn::create(radiusTween, opacityTween, nullptr);
-		auto cleanupAction = CCCallFunc::create(this, callfunc_selector(CCCircleWave::removeMeAndCleanup));
-
-		waveAction = CCSequence::create(spawnAction, cleanupAction, nullptr);
+        action = CCSequence::create(
+            CCSpawn::create(radiusTween, opacityTween, NULL),
+            CCCallFunc::create(this, callfunc_selector(CCCircleWave::removeMeAndCleanup)),
+            NULL
+        );
 	}
 
-	CCDirector::sharedDirector()->getActionManager()->addAction(waveAction, this, false);
+	CCDirector::sharedDirector()->getActionManager()->addAction(action, this, false);
 	return true;
 }
 
@@ -141,7 +124,7 @@ CCCircleWave* CCCircleWave::create(float startRadius, float endRadius, float dur
     }
 	else {
         delete ret;
-        return nullptr;
+        return NULL;
     }
 }
 
@@ -150,7 +133,7 @@ CCCircleWave* CCCircleWave::create(float startRadius, float endRadius, float dur
     return CCCircleWave::create(startRadius, endRadius, duration, fadeIn, true);
 }
 
-void CCCircleWave::followObject(CCNode *newTarget, bool staticPosition)
+void CCCircleWave::followObject(CCNode* newTarget, bool staticPosition)
 {
 	if (m_target) m_target->release();
 	m_target = newTarget;
@@ -162,4 +145,16 @@ void CCCircleWave::followObject(CCNode *newTarget, bool staticPosition)
 		schedule(schedule_selector(CCCircleWave::updatePosition), 0);
 
 	setPosition(m_target->getPosition());
+}
+
+void CCCircleWave::updateTweenAction(float value, const char* key)
+{
+	std::string keyString = std::string(key);
+
+	if (keyString == "opacity")
+        m_opacity = value;
+	else if (keyString == "radius")
+        m_radius = value;
+
+	if (m_target) setPosition(m_target->getPosition());
 }

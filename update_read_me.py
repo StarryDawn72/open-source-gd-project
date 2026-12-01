@@ -35,7 +35,7 @@ If you are in need of a function's code that isn't already on this list, or want
 
 You should view the existing reconstructions on this repo to get an idea of the style before submission.
 
-## Shortcut links to entries per class
+## Functions
 
 """
 
@@ -51,7 +51,7 @@ SUMMARY_END = ")</summary>\n"
 UL_START = "\t<ul>\n"
 UL_END = "\t</ul>\n"
 LI_START = "\t\t<li><a href=\"./versions/"
-LI_MID = ".cpp\">"
+LI_MID = '">'
 LI_END = "</a></li>\n"
 LI_SLASH = "/"
 
@@ -69,7 +69,8 @@ FINISHED_CLASSES = {
         "CCCircleWaveDelegate",
         "GJFlyGroundLayer",
         "GravityEffectSprite",
-        "CCLightning"
+        "CCLightning",
+        "GJGroundLayer"
     }
 }
 
@@ -77,46 +78,80 @@ def get_others_string(version):
     return f"""<details>
         <summary> <b>Other</b> (1)</summary>
         <ul>
-            <li><a href="./versions/{version}/FreeFunctions.cpp">Free Functions</a></li>
+            <li><a href="./versions/{version}/CustomFunctions.h">CustomFunctions</a></li>
         </ul>
     </details>
     """
+
+def is_function_def(line: str, next_line: str):
+
+    hugs_start = line == line.lstrip()
+    if not hugs_start: return False
+
+    has_parens = "(" in line and ")" in line
+    if not has_parens: return False
+
+    has_opening_brace = "{" in line or next_line == next_line.lstrip() and "{" in next_line
+    if not has_opening_brace: return False
+
+    return True
+
+def parse_func_name(line: str):
+    left = line.split("(")[0]
+
+    if "::" in left:
+        return left.split("::")[-1]
+    else:
+        left = " ".join(left.split()) 
+        return left.split(" ")[-1]
+
+# def parse_class_name(line: str):
+#     # cocos2d::CCRect cocos2d::CCLightning::someFunc(...) {}
+
+#     if "::" not in line: return ""
+
+#     left = line.split("(")[0]
 
 
 def get_entry_string(directory, version):
     directory = Path(directory)
     if not directory.exists() or not directory.is_dir():
-        return "[!ERR_1]"
+        raise Exception("Directory failure")
 
     result = []
 
-    for item in sorted(directory.iterdir()):
-        if item.is_dir():
-            cpp_count = sum(
-                1
-                for file in item.iterdir()
-                if file.is_file() and file.suffix.lower() == ".cpp"
-            )
+    for class_file in sorted(directory.iterdir()):
+        if not class_file.is_file() or class_file.suffix.lower() != ".cpp": continue
+        
+        raw = class_file.read_text("utf-8")
+        raw_lines = raw.split("\n")
+        line_count = len(raw_lines)
 
-            if item.name == ".git": continue
-            
-            complete = item.name in FINISHED_CLASSES[version]
+        complete_string = " ✔️" if (class_file.stem in FINISHED_CLASSES[version]) else ""
+        func_count = 0
+        li_strings = ""
 
-            complete_string = " ✔️" if complete else ""
-            
-            entry = HTML_START + SUMMARY_START + item.name + complete_string + SUMMARY_MID + f"{cpp_count}" + SUMMARY_END + UL_START
-            li_strings = ""
-            
-            for cpp_file in item.iterdir():
-                if cpp_file.is_file() and cpp_file.suffix.lower() == ".cpp":
-                    trimmed_name = cpp_file.name.replace(".cpp", "")
-                    current_li = LI_START + version + "/" + item.name + LI_SLASH + trimmed_name + LI_MID + trimmed_name + LI_END
-                    li_strings += current_li
+        for i in range(line_count - 1):
+            line = raw_lines[i]
+            next_line = raw_lines[i + 1]
 
-            entry += li_strings + UL_END + HTML_END
-            result.append(entry)
+            if not is_function_def(line, next_line): continue
 
-    return ''.join(result) + get_others_string(version) if result else "[!ERR_2]"
+            func_count += 1
+            name: str = parse_func_name(line)
+
+            current_li = LI_START + version + "/" + class_file.name + "#L" + str(i + 1) + LI_MID + name + LI_END
+            li_strings += current_li
+
+        entry = HTML_START + SUMMARY_START + class_file.stem + complete_string + SUMMARY_MID + f"{func_count}" + SUMMARY_END + UL_START
+        entry += li_strings + UL_END + HTML_END
+
+        result.append(entry)
+
+    if not result:
+        raise Exception("Result was null")
+
+    return ''.join(result) + get_others_string(version)
 
 def update():
     version_entries = []
@@ -127,10 +162,8 @@ def update():
 
     version_entries.reverse() # latest version first
 
-    final_string = start_string + "".join(version_entries)
-
     with README_PATH.open("w", encoding="utf-8") as file:
-        file.write(final_string)
+        file.write(start_string + "".join(version_entries))
 
     print(f"updated {README_PATH}")
 

@@ -1,8 +1,10 @@
 #include "GJFlyGroundLayer.h"
 
+using namespace cocos2d;
+
 bool GJFlyGroundLayer::init()
 {
-    if (!GJGroundLayer::init()) {
+    if (!CCLayer::init()) {
         return false;
     }
 
