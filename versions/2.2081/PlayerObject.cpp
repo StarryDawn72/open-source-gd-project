@@ -4026,7 +4026,6 @@ void PlayerObject::togglePlayerScale(bool enable, bool noEffects)
     updateRobotAnimationSpeed();
 }
 
-
 // speed changes happen here
 void PlayerObject::updateTimeMod(float speed, bool noEffects)
 {

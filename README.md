@@ -84,6 +84,22 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
+	<summary> <b>CurrencyRewardLayer</b>  (11)</summary>
+	<ul>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L9">~CurrencyRewardLayer</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L14">pulseSprite</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L29">incrementCount</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L41">incrementStarsCount</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L53">incrementMoonsCount</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L65">incrementDiamondsCount</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L77">incrementSpecialCount1</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L89">incrementSpecialCount2</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L101">createUnlockObject</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L106">createObjects</a></li>
+		<li><a href="./versions/2.2091/CurrencyRewardLayer.cpp#L111">create</a></li>
+	</ul>
+</details>
+<details>
 	<summary> <b>EndLevelLayer</b>  (1)</summary>
 	<ul>
 		<li><a href="./versions/2.2091/EndLevelLayer.cpp#L7">getEndText</a></li>
@@ -224,11 +240,13 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
-	<summary> <b>LevelEditorScene</b>  (3)</summary>
+	<summary> <b>LevelEditorScene</b>  (5)</summary>
 	<ul>
-		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L11">triggerCompEffect</a></li>
-		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L27">forceShowSelectedObjects</a></li>
-		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L56">updateVisibility</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L11">spawnNodeSort</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L15">triggerCompEffect</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L31">forceShowSelectedObjects</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L60">updateToggledGroups</a></li>
+		<li><a href="./versions/2.2091/LevelEditorScene.cpp#L87">updateVisibility</a></li>
 	</ul>
 </details>
 <details>
@@ -411,43 +429,43 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2091/PlayerObject.cpp#L3371">toggleDartMode</a></li>
 		<li><a href="./versions/2.2091/PlayerObject.cpp#L3440">toggleRollMode</a></li>
 		<li><a href="./versions/2.2091/PlayerObject.cpp#L3477">updateRobotAnimationSpeed</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3524">updateTimeMod</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3564">copyAttributes</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3590">spawnFromPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3631">updateStateVariables</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3646">resetStateVariables</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3661">resetTouchedRings</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3680">createRobot</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3721">updatePlayerRobotFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3726">createSpider</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3771">updatePlayerSpiderFrame</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3776">preCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3821">preSlopeCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L3956">collidedWithSlopeInternal</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4437">unrotateGameplayObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4457">unrotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4464">rotateGameplayObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4490">rotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4496">handleRotatedCollisionInternal</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4519">handleRotatedObjectCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4527">collidedWithObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4535">collidedWithObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4540">handleRotatedSlopeCollision</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4545">collidedWithSlope</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4557">spiderTestJumpInternal</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4922">spiderTestJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4942">bumpPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L4985">touchedObject</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5031">switchedDirTo</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5071">releaseButton</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5112">releaseAllButtons</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5120">lockPlayer</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5137">disablePlayerControls</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5151">string getFrameForStreak</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5164">setupStreak</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5252">create</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5274">ringJump</a></li>
-		<li><a href="./versions/2.2091/PlayerObject.cpp#L5556">playCompleteEffect</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3518">updateTimeMod</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3558">copyAttributes</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3584">spawnFromPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3625">updateStateVariables</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3640">resetStateVariables</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3655">resetTouchedRings</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3674">createRobot</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3715">updatePlayerRobotFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3720">createSpider</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3765">updatePlayerSpiderFrame</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3770">preCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3815">preSlopeCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L3950">collidedWithSlopeInternal</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4431">unrotateGameplayObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4451">unrotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4458">rotateGameplayObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4484">rotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4490">handleRotatedCollisionInternal</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4513">handleRotatedObjectCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4521">collidedWithObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4529">collidedWithObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4534">handleRotatedSlopeCollision</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4539">collidedWithSlope</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4551">spiderTestJumpInternal</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4916">spiderTestJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4936">bumpPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L4979">touchedObject</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5025">switchedDirTo</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5065">releaseButton</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5106">releaseAllButtons</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5114">lockPlayer</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5131">disablePlayerControls</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5145">string getFrameForStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5158">setupStreak</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5246">create</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5268">ringJump</a></li>
+		<li><a href="./versions/2.2091/PlayerObject.cpp#L5550">playCompleteEffect</a></li>
 	</ul>
 </details>
 <details>
@@ -779,46 +797,46 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2081/PlayerObject.cpp#L3852">toggleRollMode</a></li>
 		<li><a href="./versions/2.2081/PlayerObject.cpp#L3889">updateRobotAnimationSpeed</a></li>
 		<li><a href="./versions/2.2081/PlayerObject.cpp#L3929">togglePlayerScale</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4031">updateTimeMod</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4071">copyAttributes</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4097">spawnFromPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4138">updateStateVariables</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4153">resetStateVariables</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4168">resetTouchedRings</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4187">createRobot</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4228">updatePlayerRobotFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4233">createSpider</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4278">updatePlayerSpiderFrame</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4283">preCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4328">preSlopeCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4463">collidedWithSlopeInternal</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4944">unrotateGameplayObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4964">unrotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4971">rotateGameplayObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L4997">rotatePreSlopeObjects</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5003">handleRotatedCollisionInternal</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5026">handleRotatedObjectCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5034">collidedWithObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5042">collidedWithObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5047">handleRotatedSlopeCollision</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5052">collidedWithSlope</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5064">spiderTestJumpInternal</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5429">spiderTestJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5454">updateJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5863">bumpPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5906">touchedObject</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5952">switchedDirTo</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L5992">releaseButton</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6033">releaseAllButtons</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6041">lockPlayer</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6058">disablePlayerControls</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6072">string getFrameForStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6085">setupStreak</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6173">create</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6187">update</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6521">addToTouchedRings</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6540">ringJump</a></li>
-		<li><a href="./versions/2.2081/PlayerObject.cpp#L6822">playCompleteEffect</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4030">updateTimeMod</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4070">copyAttributes</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4096">spawnFromPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4137">updateStateVariables</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4152">resetStateVariables</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4167">resetTouchedRings</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4186">createRobot</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4227">updatePlayerRobotFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4232">createSpider</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4277">updatePlayerSpiderFrame</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4282">preCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4327">preSlopeCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4462">collidedWithSlopeInternal</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4943">unrotateGameplayObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4963">unrotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4970">rotateGameplayObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L4996">rotatePreSlopeObjects</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5002">handleRotatedCollisionInternal</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5025">handleRotatedObjectCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5033">collidedWithObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5041">collidedWithObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5046">handleRotatedSlopeCollision</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5051">collidedWithSlope</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5063">spiderTestJumpInternal</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5428">spiderTestJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5453">updateJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5862">bumpPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5905">touchedObject</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5951">switchedDirTo</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L5991">releaseButton</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6032">releaseAllButtons</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6040">lockPlayer</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6057">disablePlayerControls</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6071">string getFrameForStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6084">setupStreak</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6172">create</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6186">update</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6520">addToTouchedRings</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6539">ringJump</a></li>
+		<li><a href="./versions/2.2081/PlayerObject.cpp#L6821">playCompleteEffect</a></li>
 	</ul>
 </details>
 <details>

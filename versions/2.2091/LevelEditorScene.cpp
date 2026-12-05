@@ -8,6 +8,10 @@
 
 using namespace cocos2d;
 
+bool spawnNodeSort(const DelayedSpawnNode*& a, const DelayedSpawnNode*& b) {
+    return a->m_spawnDelay > b->m_spawnDelay;
+}
+
 int triggerCompEffect(const void* a, const void* b)
 {
     EffectGameObject* objA = *(EffectGameObject**)a;
@@ -50,6 +54,33 @@ void LevelEditorLayer::forceShowSelectedObjects(bool show)
         else {
             obj->m_isGroupDisabled = m_isGroupDisabledTemp;
         }
+    }
+}
+
+void LevelEditorLayer::updateToggledGroups()
+{
+    for (int i = 0; i < 10000; i++) {
+        if (m_toggledGroupStates[i] == 0) continue;
+        
+        CCArray* group = m_groups[i];
+        if (group && m_toggledGroups[i] == m_effectManager->isGroupEnabled(i)) {
+
+            bool wasToggled = m_toggledGroups[i];
+            m_toggledGroups[i] = !wasToggled;
+
+            CCObject* object;
+            CCARRAY_FOREACH(group, object) {
+                GameObject* obj = (GameObject*)object;
+
+                if (!obj->m_isSpawnOrderTrigger) {
+                    if (wasToggled)
+                        obj->groupWasEnabled();
+                    else
+                        obj->groupWasDisabled();
+                }
+            }
+        }
+        m_toggledGroupStates[i]--;
     }
 }
 

@@ -3514,13 +3514,7 @@ void PlayerObject::updateRobotAnimationSpeed()
     }
 }
 
-/*
-	 
-	This function is the core speed engine of Geometry Dash. it takes
-	the "speed" parameter to decide which of the five particle effects to play,
-	then updates the jump velocity, gravity, and time mod (m_speedMultplier).
-	
-*/
+// speed changes happen here
 void PlayerObject::updateTimeMod(float speed, bool noEffects)
 {
     if (!m_isRespawning && m_isInPlayLayer && !noEffects && m_playerSpeed != speed) {

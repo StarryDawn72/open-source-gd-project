@@ -9,5 +9,6 @@
 #define kObjectNoAutoJumpModifier 1813
 #define kObjectSpawnTrigger 1268
 #define kObjectPlayerTouchToggleBlock 3643
+#define kObjectRotateGameplayTrigger 2900
 
 // TODO: make class

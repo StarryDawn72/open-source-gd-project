@@ -1,4 +1,4 @@
-#include "LevelEditorLayer.h"
+#include "LevelEditorScene.h"
 
 using namespace cocos2d;
 

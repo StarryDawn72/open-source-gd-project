@@ -74,6 +74,8 @@ FINISHED_CLASSES = {
     }
 }
 
+functions_in_version = 0
+
 def get_others_string(version):
     return f"""<details>
         <summary> <b>Other</b> (1)</summary>
@@ -118,6 +120,9 @@ def get_entry_string(directory, version):
     if not directory.exists() or not directory.is_dir():
         raise Exception("Directory failure")
 
+    global functions_in_version
+    functions_in_version = 0
+
     result = []
 
     for class_file in sorted(directory.iterdir()):
@@ -147,6 +152,7 @@ def get_entry_string(directory, version):
         entry += li_strings + UL_END + HTML_END
 
         result.append(entry)
+        functions_in_version += func_count
 
     if not result:
         raise Exception("Result was null")
@@ -159,6 +165,7 @@ def update():
     for item in sorted(VERSIONS_DIR.iterdir()):
         if item.is_dir():
             version_entries.append("### " + item.name + "\n\n" + get_entry_string(item, item.name) + "\n")
+            # version_entries.append("### " + item.name + f" ({functions_in_version})\n\n" + get_entry_string(item, item.name) + "\n")
 
     version_entries.reverse() # latest version first
 
