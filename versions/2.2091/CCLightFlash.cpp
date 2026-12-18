@@ -29,7 +29,7 @@ void CCLightFlash::fadeAndRemove()
         CCLightStrip* strip = (CCLightStrip*)m_lightStripArray->objectAtIndex(i);
 
         float startDelay = CCRANDOM_0_1() * 0.2f;
-        float tweenDuration = (CCRANDOM_MINUS1_1() * 0.1f) + 0.5f; // range: [-0.6, 0.6]
+        float tweenDuration = (CCRANDOM_MINUS1_1() * 0.1f) + 0.5f; // range: [0.4, 0.6]
 
         CCSequence* seq = CCSequence::create(
             CCDelayTime::create(startDelay), 
