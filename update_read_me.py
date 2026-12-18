@@ -70,7 +70,8 @@ FINISHED_CLASSES = {
         "GravityEffectSprite",
         "CCLightning",
         "GJGroundLayer",
-        "CCLightStrip"
+        "CCLightStrip",
+        "CCLightFlash"
     }
 }
 

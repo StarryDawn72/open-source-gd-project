@@ -52,6 +52,16 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
+	<summary> <b>CCLightFlash ✔️</b>  (5)</summary>
+	<ul>
+		<li><a href="./versions/2.2091/CCLightFlash.cpp#L6">cleanupFlash</a></li>
+		<li><a href="./versions/2.2091/CCLightFlash.cpp#L12">removeLights</a></li>
+		<li><a href="./versions/2.2091/CCLightFlash.cpp#L19">~CCLightFlash</a></li>
+		<li><a href="./versions/2.2091/CCLightFlash.cpp#L24">fadeAndRemove</a></li>
+		<li><a href="./versions/2.2091/CCLightFlash.cpp#L56">showFlash</a></li>
+	</ul>
+</details>
+<details>
 	<summary> <b>CCLightning ✔️</b>  (26)</summary>
 	<ul>
 		<li><a href="./versions/2.2091/CCLightning.cpp#L7">~CCLightning</a></li>
