@@ -16,10 +16,9 @@ Complex functions are verified by overriding the original and testing the behavi
 
 *Note: if you see member variables that don't exist in the Geode bindings, that's because some of were renamed. A list of them can be found in [the markdown file](./RENAMED_BINDINGS.md)*.
 
-## Information
-
-- Game versions: 2.2081, 2.2091
-- Software used for reversing: [Hex-Rays IDA Professional 9.5](https://hex-rays.com/ida-pro) with [BromaIDA for symbols](https://github.com/Stazzical/BromaIDA)
+## Versions in this repo
+- 2.2091
+- 2.2081
 
 ## Contribution (please read)
 
@@ -70,7 +69,8 @@ FINISHED_CLASSES = {
         "GJFlyGroundLayer",
         "GravityEffectSprite",
         "CCLightning",
-        "GJGroundLayer"
+        "GJGroundLayer",
+        "CCLightStrip"
     }
 }
 

@@ -13,10 +13,9 @@ Complex functions are verified by overriding the original and testing the behavi
 
 *Note: if you see member variables that don't exist in the Geode bindings, that's because some of were renamed. A list of them can be found in [the markdown file](./RENAMED_BINDINGS.md)*.
 
-## Information
-
-- Game versions: 2.2081, 2.2091
-- Software used for reversing: [Hex-Rays IDA Professional 9.5](https://hex-rays.com/ida-pro) with [BromaIDA for symbols](https://github.com/Stazzical/BromaIDA)
+## Versions in this repo
+- 2.2091
+- 2.2081
 
 ## Contribution (please read)
 
@@ -81,6 +80,15 @@ You should view the existing reconstructions on this repo to get an idea of the 
 		<li><a href="./versions/2.2091/CCLightning.cpp#L183">lightningWithStrikePoint</a></li>
 		<li><a href="./versions/2.2091/CCLightning.cpp#L197">strikeRandom</a></li>
 		<li><a href="./versions/2.2091/CCLightning.cpp#L203">strikeWithSeed</a></li>
+	</ul>
+</details>
+<details>
+	<summary> <b>CCLightStrip ✔️</b>  (4)</summary>
+	<ul>
+		<li><a href="./versions/2.2091/CCLightStrip.cpp#L5">draw</a></li>
+		<li><a href="./versions/2.2091/CCLightStrip.cpp#L33">init</a></li>
+		<li><a href="./versions/2.2091/CCLightStrip.cpp#L60">create</a></li>
+		<li><a href="./versions/2.2091/CCLightStrip.cpp#L75">updateTweenAction</a></li>
 	</ul>
 </details>
 <details>
