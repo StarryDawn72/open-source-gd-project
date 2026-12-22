@@ -932,7 +932,7 @@ void PlayerObject::playSpawnEffect()
 	float blinkDuration = 0.4f;
 	unsigned int blinks = 4;
 
-	auto blinkSequence = CCSequence::create(
+	CCSequence* blinkSequence = CCSequence::create(
         (CCFiniteTimeAction *)CCBlink::create(blinkDuration, blinks),
         CCShow::create(),
         NULL
@@ -946,7 +946,7 @@ void PlayerObject::playSpawnEffect()
 		for (int i = 0; i < 4; i++) {
 			float rippleInterval = 0.1f;
 
-			auto rippleSequence = CCSequence::create(
+			CCSequence* rippleSequence = CCSequence::create(
                 (CCFiniteTimeAction *)CCDelayTime::create(i * rippleInterval),
                 CCCallFunc::create(this, callfunc_selector(PlayerObject::spawnCircle)), 
                 NULL
@@ -3829,7 +3829,7 @@ void PlayerObject::toggleDartMode(bool enable, bool noEffects) {
             !GameManager::get()->m_playLayer->m_skipArtReload &&
             !noEffects
         ) {
-            auto circleWave = CCCircleWave::create(10.0f, 60.0f, 0.4f, false);
+            CCCircleWave* circleWave = CCCircleWave::create(10.0f, 60.0f, 0.4f, false);
             circleWave->m_color = m_playerColor1;
             circleWave->setPosition(m_lastPortalPos);
             circleWave->m_circleMode = CircleMode::Outline;
@@ -4733,8 +4733,7 @@ void PlayerObject::collidedWithSlopeInternal(float dt, GameObject *object, bool 
     if (m_isSideways) {
 		int slopeUniqueID = object->m_uniqueID;
 
-		auto it = m_rotatedObjectDeltas.find(slopeUniqueID);
-		if (it != m_rotatedObjectDeltas.end()) {
+		if (it = m_rotatedObjectDeltas.find(slopeUniqueID) != m_rotatedObjectDeltas.end()) {
 
 			GJPointDouble& entry = m_rotatedObjectDeltas[slopeUniqueID];
         	slopeYPosAdjusted -= entry.m_y;
@@ -5735,6 +5734,8 @@ void PlayerObject::updateJump(float dt)
 					}
 				}
 				m_shouldTryPlacingCheckpoint = true;
+
+                // TODO: FIX THIS!!!!!
 
 				// WARNING: this timestamp method is not likely to be 100% equivalent. Please
 				// look into _ftime64 for exactness if truly needed.
@@ -6843,7 +6844,7 @@ void PlayerObject::playCompleteEffect(bool noEffects, bool instant)
     if (instant)
         setOpacity(0);
     else {
-        auto fade = CCFadeTo::create(0.1f, 0);
+        CCFadeTo* fade = CCFadeTo::create(0.1f, 0);
         fade->setTag(kTagActionCompletionPlayerFadeOut);
         runAction(fade);
     }
@@ -6851,7 +6852,7 @@ void PlayerObject::playCompleteEffect(bool noEffects, bool instant)
     if (noEffects)
         return;
 
-    auto explodeEffect = CCParticleSystemQuad::create("explodeEffectVortex.plist", false);
+    CCParticleSystemQuad* explodeEffect = CCParticleSystemQuad::create("explodeEffectVortex.plist", false);
 
     explodeEffect->setPositionType(tCCPositionType::kCCPositionTypeGrouped);
     explodeEffect->setAutoRemoveOnFinish(true);
@@ -6874,19 +6875,19 @@ void PlayerObject::playCompleteEffect(bool noEffects, bool instant)
 
     explodeEffect->resetSystem();
 
-    auto ripple1 = CCCircleWave::create(20.0f, 80.0f, 0.72f, false);
+    CCCircleWave* ripple1 = CCCircleWave::create(20.0f, 80.0f, 0.72f, false);
     ripple1->m_color = m_playerColor1;
     ripple1->setPosition(getPosition());
     parentLayer->addChild(ripple1, 99);
 
                                              // TODO: fix this
-    auto ripple2 = CCCircleWave::create(30.0f, 50.0f, 0.84000003f, false);
+    CCCircleWave* ripple2 = CCCircleWave::create(30.0f, 50.0f, 0.84000003f, false);
     ripple2->m_color = m_playerColor2;
     ripple2->setPosition(getPosition());
     ripple2->m_opacityMod = 0.8f;
     m_parentLayer->addChild(ripple2, 1000);
                                              // TODO: fix this too
-    auto ripple3 = CCCircleWave::create(30.0f, 20.0f, 0.96000004f, false);
+    CCCircleWave* ripple3 = CCCircleWave::create(30.0f, 20.0f, 0.96000004f, false);
     ripple3->m_color = m_playerColor1;
     ripple3->setPosition(getPosition());
     ripple3->m_opacityMod = 0.8f;
