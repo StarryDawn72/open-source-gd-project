@@ -6875,19 +6875,18 @@ void PlayerObject::playCompleteEffect(bool noEffects, bool instant)
 
     explodeEffect->resetSystem();
 
-    CCCircleWave* ripple1 = CCCircleWave::create(20.0f, 80.0f, 0.72f, false);
+    CCCircleWave* ripple1 = CCCircleWave::create(20.0f, 80.0f, 0.6f * 1.2f, false);
     ripple1->m_color = m_playerColor1;
     ripple1->setPosition(getPosition());
     parentLayer->addChild(ripple1, 99);
 
-                                             // TODO: fix this
-    CCCircleWave* ripple2 = CCCircleWave::create(30.0f, 50.0f, 0.84000003f, false);
+    CCCircleWave* ripple2 = CCCircleWave::create(30.0f, 50.0f, 0.6f * 1.4f, false);
     ripple2->m_color = m_playerColor2;
     ripple2->setPosition(getPosition());
     ripple2->m_opacityMod = 0.8f;
     m_parentLayer->addChild(ripple2, 1000);
-                                             // TODO: fix this too
-    CCCircleWave* ripple3 = CCCircleWave::create(30.0f, 20.0f, 0.96000004f, false);
+
+    CCCircleWave* ripple3 = CCCircleWave::create(30.0f, 20.0f, 0.6f * 1.6f, false);
     ripple3->m_color = m_playerColor1;
     ripple3->setPosition(getPosition());
     ripple3->m_opacityMod = 0.8f;
