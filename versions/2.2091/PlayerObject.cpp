@@ -161,7 +161,7 @@ void PlayerObject::stopBurstEffect()
 
 void PlayerObject::setColor(const ccColor3B& color)
 {
-	setColor(color);
+	CCSprite::setColor(color);
 	m_iconSprite->setColor(color);
 	m_vehicleSprite->setColor(color);
 	m_robotSprite->updateColor01(color);
@@ -486,7 +486,7 @@ float PlayerObject::getOldPosition(float timeAgo)
     if (timeAgo <= 0.0f)
         return m_obPosition.y;
 
-    int timeIndex = std::min((int)floorf(timeAgo / kFollowPlayerYStoreTimeInterval), 199);
+    int timeIndex = MIN((int)floorf(timeAgo / kFollowPlayerYStoreTimeInterval), 199);
 
     int index = m_followPlayerYIndex;
     if (timeIndex >= 0)
@@ -771,9 +771,9 @@ void PlayerObject::updateCollideBottom(float y, GameObject* object)
         m_collidedBottomMaxY = y;
     else {
         if (m_isUpsideDown)
-            m_collidedBottomMaxY = std::min(m_collidedBottomMaxY, (double)y);
+            m_collidedBottomMaxY = MIN(m_collidedBottomMaxY, (double)y);
         else
-            m_collidedBottomMaxY = std::max(m_collidedBottomMaxY, (double)y);
+            m_collidedBottomMaxY = MAX(m_collidedBottomMaxY, (double)y);
     }
 
     if (uniqueId)
@@ -790,9 +790,9 @@ void PlayerObject::updateCollideTop(float y, GameObject* object)
         m_collidedTopMinY = y;
     else {
         if (m_isUpsideDown)
-            m_collidedTopMinY = std::max(m_collidedTopMinY, (double)y);
+            m_collidedTopMinY = MAX(m_collidedTopMinY, (double)y);
         else
-            m_collidedTopMinY = std::min(m_collidedTopMinY, (double)y);
+            m_collidedTopMinY = MIN(m_collidedTopMinY, (double)y);
     }
 
     if (uniqueId)
@@ -1394,9 +1394,9 @@ void PlayerObject::updateShipRotation(float dt)
     if (m_isBird) {
 
         if (m_isGoingLeft == m_isUpsideDown)
-            angle = std::max(angle, -0.1f);
+            angle = MAX(angle, -0.1f);
         else
-            angle = std::min(angle, 0.1f);
+            angle = MIN(angle, 0.1f);
 
         if (m_isPlatformer) {
             speed = 0.07f;
@@ -1445,7 +1445,7 @@ void PlayerObject::updateShipRotation(float dt)
     if (m_isCollidingWithSlope && isFlying())
         speed *= 0.25f;
 
-    dt = std::min(dt, speed * dt);
+    dt = MIN(dt, speed * dt);
 
     setRotation(CC_RADIANS_TO_DEGREES(Slerp2D(radians, angle, dt)));
 }
