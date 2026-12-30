@@ -189,11 +189,9 @@ void PlayerObject::spawnCircle()
 		// Fade in:      true
 		CCCircleWave* circleEffect = CCCircleWave::create(70.0f, 2.0f, 0.3f, true);
 
-		circleEffect->m_color.r = m_playerColor1.r;
-		circleEffect->m_color.g = m_playerColor1.g;
-		circleEffect->m_color.b = m_playerColor1.b;
-		
-		setPosition(getPosition());
+		circleEffect->m_color = m_playerColor1;
+		circleEffect->setPosition(getPosition());
+        
 		m_parentLayer->addChild(circleEffect, 0);
 
 		circleEffect->followObject(this, true);
