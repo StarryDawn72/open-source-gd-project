@@ -59,5 +59,32 @@ void PlayLayer::screenFlipObject(GameObject* object)
         if ((int)absRot % 90)
             object->setRotation(dir * object->m_startRotationX);        
     }
+}
 
+void PlayLayer::spawnFirework()
+{
+    GM->colorForIdx(GM->getPlayerColor2()); // :fire:
+    ccColor4F fireworkColor = ccc4FFromccc3B(GM->colorForIdx(GM->getPlayerColor()));
+    fireworkColor = ccc4FFromccc3B(m_player1->m_playerColor1); // nice work rob
+
+    CCSize winSize = CCDirector::sharedDirector()->getWinSize();
+
+    CCPoint pos = ccp(
+        (winSize.width  - 50.0f) * CCRANDOM_0_1() + 50.0f,
+        (winSize.height - 50.0f) * CCRANDOM_0_1() + 50.0f
+    );
+
+    CCCircleWave* circle = CCCircleWave::create(10.0f, 35.0f + CCRANDOM_0_1() * 15.0f, 0.5f, true);
+    circle->m_lineWidth = 4;
+    circle->m_color = m_player1->m_playerColor2;
+    circle->setPosition(pos);
+    addChild(circle, 10);
+
+    CCParticleSystemQuad* firework = CCParticleSystemQuad::create("firework.plist", false);
+    firework->setAutoRemoveOnFinish(true);
+    addChild(firework, 13);
+
+    firework->setPosition(pos);
+    firework->setStartColor(fireworkColor);
+    firework->setEndColor(fireworkColor);
 }
