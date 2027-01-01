@@ -493,9 +493,10 @@ You should view the existing reconstructions on this repo to get an idea of the 
 	</ul>
 </details>
 <details>
-	<summary> <b>PlayScene</b>  (1)</summary>
+	<summary> <b>PlayScene</b>  (2)</summary>
 	<ul>
 		<li><a href="./versions/2.2091/PlayScene.cpp#L11">screenFlipObject</a></li>
+		<li><a href="./versions/2.2091/PlayScene.cpp#L64">spawnFirework</a></li>
 	</ul>
 </details>
 <details>
